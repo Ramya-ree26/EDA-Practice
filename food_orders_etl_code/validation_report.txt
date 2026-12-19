@@ -1,0 +1,12 @@
+FOOD ORDERS ETL VALIDATION REPORT
+========================================
+PASS: Expected row count - Found 1000 rows; expected 1000 for this source file.
+PASS: Expected column count - Found 17 columns; expected 17.
+FAIL: No missing values - Total missing cells: 2603.
+PASS: No duplicate Order IDs - Duplicate Order IDs: 0.
+PASS: No negative monetary values - Negative values by column: {'Order Value': 0, 'Delivery Fee': 0, 'Commission Fee': 0, 'Payment Processing Fee': 0, 'Refunds/Chargebacks': 0}.
+PASS: Delivery timestamp follows order timestamp - Invalid timestamp pairs: 0.
+PASS: No negative delivery durations - Negative delivery durations: 0.
+PASS: SQLite row count matches CSV - CSV rows: 1000; SQLite rows: 1000.
+
+Passed: 7/8 checks

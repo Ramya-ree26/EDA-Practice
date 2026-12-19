@@ -1,0 +1,1001 @@
+Order ID,Customer ID,Restaurant ID,Order Date and Time,Delivery Date and Time,Order Value,Delivery Fee,Payment Method,Discounts and Offers,Commission Fee,Payment Processing Fee,Refunds/Chargebacks,Weather Condition,Order Channel,Delivery Duration (Minutes),Order Date,Order Hour
+1,C8270,R2924,2024-01-02 01:11:00,2024-01-02 02:39:00,1914.0,0.0,Credit Card,5% on App,150.0,47.0,0.0,Rainy,Mobile App,88.0,2024-01-02,1.0
+2,C1860,R2054,2024-02-02 22:11:00,2024-02-02 22:46:00,986.0,40.0,Digital Wallet,10%,198.0,23.0,0.0,Cloudy,Mobile App,35.0,2024-02-02,22.0
+3,C6390,R2870,,,937.0,30.0,Cash on Delivery,15% New User,195.0,45.0,0.0,Humid,Mobile App,,,
+4,C6191,R2642,,,1463.0,30.0,Cash on Delivery,No Discount,146.0,27.0,0.0,Rainy,Mobile App,,,
+5,C6734,R2799,,,1992.0,30.0,Cash on Delivery,50 off Promo,130.0,50.0,0.0,Sunny,Mobile App,,,
+6,C7265,R2777,,,439.0,20.0,Cash on Delivery,10%,92.0,27.0,150.0,Humid,Mobile App,,,
+7,C1466,R2457,2024-12-01 23:55:00,,303.0,30.0,Digital Wallet,5% on App,144.0,12.0,50.0,Rainy,Partner App,,2024-12-01,23.0
+8,C5426,R2978,,,260.0,0.0,Credit Card,10%,55.0,19.0,0.0,Rainy,Mobile App,,,
+9,C6578,R2877,2024-02-01 18:29:00,2024-02-01 20:23:00,1663.0,40.0,Cash on Delivery,5% on App,116.0,48.0,0.0,Sunny,Website,114.0,2024-02-01,18.0
+10,C9322,R2161,2024-05-01 00:50:00,2024-05-01 02:10:00,491.0,40.0,Digital Wallet,10%,189.0,10.0,0.0,Cloudy,Mobile App,80.0,2024-05-01,0.0
+11,C2685,R2379,2024-01-01 17:02:00,2024-01-01 18:21:00,868.0,0.0,Cash on Delivery,5% on App,149.0,36.0,0.0,Sunny,Mobile App,79.0,2024-01-01,17.0
+12,C1769,R2992,2024-09-01 17:15:00,2024-09-01 17:55:00,1800.0,20.0,Credit Card,15% New User,61.0,36.0,0.0,Humid,Mobile App,40.0,2024-09-01,17.0
+13,C7949,R2086,2024-05-01 16:43:00,2024-05-01 18:08:00,674.0,0.0,Cash on Delivery,No Discount,115.0,20.0,0.0,Cloudy,Mobile App,85.0,2024-05-01,16.0
+14,C3433,R2054,2024-04-02 18:48:00,2024-04-02 20:28:00,633.0,30.0,Digital Wallet,15% New User,51.0,14.0,50.0,Rainy,Partner App,100.0,2024-04-02,18.0
+15,C6311,R2475,2024-03-02 00:49:00,2024-03-02 02:00:00,1193.0,0.0,Credit Card,No Discount,192.0,16.0,0.0,Cloudy,Mobile App,71.0,2024-03-02,0.0
+16,C6051,R2799,,,992.0,30.0,Digital Wallet,15% New User,200.0,28.0,0.0,Sunny,Mobile App,,,
+17,C7420,R2177,2024-04-02 17:48:00,2024-04-02 19:26:00,504.0,20.0,Credit Card,15% New User,130.0,30.0,0.0,Cloudy,Mobile App,98.0,2024-04-02,17.0
+18,C2184,R2390,,,707.0,30.0,Credit Card,10%,184.0,24.0,0.0,Sunny,Website,,,
+19,C5555,R2348,,,1798.0,30.0,Credit Card,50 off Promo,191.0,44.0,0.0,Rainy,Mobile App,,,
+20,C4385,R2007,,,1714.0,50.0,Cash on Delivery,5% on App,119.0,46.0,100.0,Cloudy,Mobile App,,,
+21,C7396,R2832,,,1640.0,40.0,Digital Wallet,5% on App,164.0,21.0,0.0,Rainy,Partner App,,,
+22,C9666,R2312,2024-05-01 10:18:00,2024-05-01 11:07:00,927.0,0.0,Digital Wallet,5% on App,137.0,39.0,0.0,Sunny,Website,49.0,2024-05-01,10.0
+23,C3558,R2758,,,1243.0,40.0,Digital Wallet,No Discount,55.0,29.0,100.0,Humid,Partner App,,,
+24,C8849,R2834,2024-07-02 16:46:00,2024-07-02 18:24:00,1937.0,20.0,Credit Card,5% on App,76.0,46.0,0.0,Humid,Mobile App,98.0,2024-07-02,16.0
+25,C3047,R2983,,,789.0,50.0,Cash on Delivery,5% on App,131.0,12.0,0.0,Rainy,Mobile App,,,
+26,C3747,R2982,2024-12-01 02:35:00,2024-12-01 03:55:00,1811.0,0.0,Credit Card,10%,137.0,18.0,0.0,Sunny,Mobile App,80.0,2024-12-01,2.0
+27,C1189,R2442,2024-11-01 16:36:00,2024-11-01 18:21:00,1001.0,20.0,Digital Wallet,15% New User,169.0,50.0,0.0,Cloudy,Partner App,105.0,2024-11-01,16.0
+28,C3734,R2766,2024-03-02 04:14:00,2024-03-02 05:45:00,1340.0,20.0,Cash on Delivery,5% on App,73.0,48.0,100.0,Sunny,Mobile App,91.0,2024-03-02,4.0
+29,C4005,R2327,,,155.0,0.0,Cash on Delivery,50 off Promo,151.0,35.0,0.0,Sunny,Website,,,
+30,C5658,R2053,2024-05-02 22:00:00,2024-05-02 23:06:00,465.0,20.0,Cash on Delivery,5% on App,83.0,11.0,0.0,Rainy,Mobile App,66.0,2024-05-02,22.0
+31,C2899,R2760,,,1822.0,0.0,Digital Wallet,No Discount,96.0,32.0,0.0,Rainy,Mobile App,,,
+32,C8734,R2238,2024-03-01 11:19:00,2024-03-01 12:59:00,1040.0,0.0,Cash on Delivery,No Discount,73.0,32.0,0.0,Humid,Website,100.0,2024-03-01,11.0
+33,C2267,R2228,2024-01-02 04:04:00,2024-01-02 04:59:00,1867.0,30.0,Cash on Delivery,No Discount,114.0,30.0,50.0,Sunny,Mobile App,55.0,2024-01-02,4.0
+34,C2528,R2578,,,1040.0,40.0,Credit Card,No Discount,67.0,25.0,0.0,Sunny,Partner App,,,
+35,C4556,R2050,,,554.0,20.0,Credit Card,No Discount,93.0,18.0,0.0,Cloudy,Mobile App,,,
+36,C4890,R2608,2024-04-01 10:48:00,2024-04-01 11:21:00,203.0,20.0,Cash on Delivery,50 off Promo,125.0,22.0,0.0,Sunny,Mobile App,33.0,2024-04-01,10.0
+37,C9838,R2603,2024-04-01 16:09:00,2024-04-01 16:59:00,176.0,30.0,Cash on Delivery,5% on App,106.0,37.0,0.0,Sunny,Mobile App,50.0,2024-04-01,16.0
+38,C6393,R2263,,,329.0,30.0,Unknown,10%,156.0,36.0,0.0,Cloudy,Mobile App,,,
+39,C9792,R2417,2024-05-02 17:18:00,2024-05-02 18:08:00,1381.0,30.0,Credit Card,10%,173.0,26.0,0.0,Sunny,Mobile App,50.0,2024-05-02,17.0
+40,C9433,R2802,,,1387.0,50.0,Credit Card,5% on App,200.0,47.0,0.0,Rainy,Mobile App,,,
+41,C8513,R2095,2024-02-01 01:38:00,2024-02-01 02:22:00,430.0,30.0,Unknown,5% on App,188.0,45.0,150.0,Cloudy,Mobile App,44.0,2024-02-01,1.0
+42,C3612,R2087,,,1305.0,50.0,Digital Wallet,No Discount,165.0,10.0,0.0,Rainy,Mobile App,,,
+43,C8041,R2077,,,992.0,0.0,Credit Card,10%,142.0,27.0,0.0,Rainy,Mobile App,,,
+44,C7235,R2287,,,1891.0,20.0,Cash on Delivery,10%,91.0,18.0,0.0,Sunny,Mobile App,,,
+45,C6486,R2119,2024-01-01 07:15:00,2024-01-01 08:25:00,1673.0,40.0,Credit Card,5% on App,77.0,22.0,100.0,Rainy,Mobile App,70.0,2024-01-01,7.0
+46,C8099,R2813,2024-04-01 22:56:00,2024-05-01 00:02:00,787.0,30.0,Digital Wallet,10%,172.0,49.0,0.0,Rainy,Mobile App,41826.0,2024-04-01,22.0
+47,C1775,R2490,,,1040.0,20.0,Cash on Delivery,No Discount,73.0,24.0,150.0,Sunny,Mobile App,,,
+48,C9226,R2911,2024-06-01 07:54:00,2024-06-01 09:05:00,1399.0,20.0,Digital Wallet,No Discount,185.0,13.0,0.0,Sunny,Website,71.0,2024-06-01,7.0
+49,C4152,R2451,,,1775.0,30.0,Cash on Delivery,No Discount,155.0,42.0,50.0,Rainy,Partner App,,,
+50,C2585,R2499,2024-07-02 22:23:00,2024-07-02 23:53:00,398.0,30.0,Digital Wallet,15% New User,167.0,33.0,0.0,Sunny,Mobile App,90.0,2024-07-02,22.0
+51,C4943,R2164,,,1056.0,0.0,Cash on Delivery,5% on App,102.0,45.0,0.0,Sunny,Mobile App,,,
+52,C8555,R2181,2024-01-01 09:38:00,2024-01-01 11:15:00,898.0,30.0,Cash on Delivery,15% New User,181.0,50.0,0.0,Sunny,Mobile App,97.0,2024-01-01,9.0
+53,C4073,R2468,2024-11-01 20:30:00,2024-11-01 21:52:00,1214.0,20.0,Cash on Delivery,10%,149.0,19.0,0.0,Rainy,Mobile App,82.0,2024-11-01,20.0
+54,C2021,R2909,,,579.0,30.0,Unknown,10%,54.0,45.0,50.0,Rainy,Mobile App,,,
+55,C4843,R2734,,,672.0,50.0,Digital Wallet,50 off Promo,98.0,29.0,0.0,Rainy,Mobile App,,,
+56,C8989,R2822,2024-02-02 21:59:00,2024-02-02 23:44:00,557.0,30.0,Digital Wallet,10%,147.0,50.0,0.0,Rainy,Mobile App,105.0,2024-02-02,21.0
+57,C7873,R2943,2024-05-01 02:08:00,2024-05-01 03:01:00,1574.0,20.0,Cash on Delivery,15% New User,79.0,20.0,0.0,Cloudy,Partner App,53.0,2024-05-01,2.0
+58,C6675,R2977,,,464.0,0.0,Cash on Delivery,10%,121.0,21.0,0.0,Cloudy,Mobile App,,,
+59,C1161,R2006,,,958.0,40.0,Digital Wallet,5% on App,152.0,30.0,50.0,Sunny,Mobile App,,,
+60,C5297,R2329,2024-02-01 23:15:00,2024-03-01 00:14:00,1798.0,30.0,Cash on Delivery,10%,112.0,39.0,100.0,Sunny,Website,40379.0,2024-02-01,23.0
+61,C1995,R2774,2024-05-01 13:31:00,2024-05-01 15:28:00,450.0,20.0,Cash on Delivery,50 off Promo,75.0,46.0,0.0,Rainy,Partner App,117.0,2024-05-01,13.0
+62,C8629,R2672,2024-03-01 12:21:00,2024-03-01 12:57:00,1778.0,40.0,Cash on Delivery,10%,86.0,29.0,0.0,Cloudy,Mobile App,36.0,2024-03-01,12.0
+63,C2016,R2150,,,1523.0,40.0,Credit Card,15% New User,56.0,34.0,0.0,Cloudy,Mobile App,,,
+64,C8869,R2084,,,352.0,50.0,Cash on Delivery,15% New User,176.0,21.0,150.0,Rainy,Mobile App,,,
+65,C7439,R2146,2024-03-02 01:19:00,2024-03-02 03:08:00,880.0,40.0,Credit Card,No Discount,141.0,30.0,0.0,Cloudy,Mobile App,109.0,2024-03-02,1.0
+66,C8892,R2623,2024-06-02 02:39:00,2024-06-02 04:00:00,902.0,20.0,Cash on Delivery,15% New User,152.0,34.0,100.0,Cloudy,Partner App,81.0,2024-06-02,2.0
+67,C7863,R2380,,,1111.0,20.0,Digital Wallet,15% New User,102.0,20.0,50.0,Cloudy,Mobile App,,,
+68,C8916,R2914,2024-04-02 02:49:00,2024-04-02 04:04:00,558.0,30.0,Credit Card,50 off Promo,128.0,18.0,0.0,Sunny,Mobile App,75.0,2024-04-02,2.0
+69,C9529,R2547,,,1822.0,30.0,Credit Card,5% on App,157.0,34.0,0.0,Sunny,Mobile App,,,
+70,C1878,R2284,2024-05-02 04:31:00,2024-05-02 05:12:00,1016.0,30.0,Cash on Delivery,50 off Promo,161.0,44.0,0.0,Cloudy,Mobile App,41.0,2024-05-02,4.0
+71,C5887,R2699,,,598.0,40.0,Cash on Delivery,No Discount,56.0,41.0,0.0,Sunny,Partner App,,,
+72,C5859,R2081,,,1049.0,40.0,Credit Card,50 off Promo,116.0,23.0,0.0,Cloudy,Mobile App,,,
+73,C7331,R2513,,,607.0,50.0,Digital Wallet,10%,157.0,10.0,50.0,Humid,Mobile App,,,
+74,C9571,R2896,,,1427.0,30.0,Digital Wallet,5% on App,160.0,26.0,0.0,Sunny,Partner App,,,
+75,C9684,R2814,2024-03-01 20:12:00,2024-03-01 20:56:00,600.0,0.0,Cash on Delivery,10%,197.0,34.0,0.0,Sunny,Partner App,44.0,2024-03-01,20.0
+76,C8208,R2708,2024-01-02 19:26:00,2024-01-02 20:09:00,902.0,30.0,Digital Wallet,No Discount,132.0,17.0,150.0,Sunny,Mobile App,43.0,2024-01-02,19.0
+77,C6276,R2915,,,697.0,0.0,Digital Wallet,5% on App,173.0,14.0,0.0,Sunny,Mobile App,,,
+78,C3062,R2522,,,265.0,40.0,Cash on Delivery,15% New User,188.0,14.0,0.0,Rainy,Mobile App,,,
+79,C1064,R2745,2024-06-02 07:52:00,2024-06-02 08:36:00,1538.0,50.0,Digital Wallet,50 off Promo,153.0,50.0,0.0,Cloudy,Mobile App,44.0,2024-06-02,7.0
+80,C9006,R2385,2024-02-01 16:41:00,2024-02-01 18:13:00,561.0,50.0,Cash on Delivery,10%,116.0,44.0,150.0,Rainy,Mobile App,92.0,2024-02-01,16.0
+81,C3568,R2706,2024-01-02 17:31:00,2024-01-02 19:08:00,1019.0,20.0,Credit Card,No Discount,56.0,28.0,0.0,Rainy,Mobile App,97.0,2024-01-02,17.0
+82,C6463,R2470,,,213.0,40.0,Cash on Delivery,15% New User,200.0,32.0,0.0,Cloudy,Partner App,,,
+83,C3027,R2118,,,1556.0,40.0,Credit Card,50 off Promo,159.0,18.0,0.0,Rainy,Partner App,,,
+84,C3695,R2395,,,1091.0,50.0,Credit Card,15% New User,83.0,39.0,0.0,Sunny,Website,,,
+85,C6258,R2531,2024-01-01 21:59:00,2024-01-01 23:20:00,1479.0,40.0,Digital Wallet,50 off Promo,155.0,25.0,0.0,Sunny,Partner App,81.0,2024-01-01,21.0
+86,C6618,R2260,2024-01-01 03:21:00,2024-01-01 04:53:00,1818.0,50.0,Digital Wallet,5% on App,196.0,42.0,0.0,Sunny,Website,92.0,2024-01-01,3.0
+87,C7736,R2804,2024-06-02 20:39:00,2024-06-02 22:21:00,306.0,20.0,Digital Wallet,15% New User,107.0,11.0,100.0,Rainy,Website,102.0,2024-06-02,20.0
+88,C1391,R2933,2024-03-02 15:21:00,2024-03-02 16:43:00,1891.0,50.0,Cash on Delivery,15% New User,128.0,23.0,0.0,Cloudy,Website,82.0,2024-03-02,15.0
+89,C6892,R2255,,,1358.0,40.0,Digital Wallet,15% New User,97.0,10.0,0.0,Sunny,Mobile App,,,
+90,C4561,R2733,,,1565.0,30.0,Credit Card,No Discount,164.0,35.0,0.0,Cloudy,Mobile App,,,
+91,C7184,R2904,,,1478.0,30.0,Digital Wallet,No Discount,90.0,34.0,0.0,Sunny,Mobile App,,,
+92,C4099,R2225,2024-03-02 21:08:00,2024-03-02 21:44:00,614.0,50.0,Digital Wallet,50 off Promo,97.0,25.0,150.0,Rainy,Mobile App,36.0,2024-03-02,21.0
+93,C7278,R2052,,,1331.0,50.0,Cash on Delivery,15% New User,74.0,24.0,0.0,Cloudy,Mobile App,,,
+94,C9392,R2939,,,808.0,30.0,Cash on Delivery,5% on App,165.0,35.0,0.0,Sunny,Mobile App,,,
+95,C4104,R2866,,,1976.0,40.0,Credit Card,No Discount,127.0,25.0,50.0,Sunny,Mobile App,,,
+96,C8215,R2499,2024-10-01 05:17:00,2024-10-01 05:51:00,1248.0,40.0,Cash on Delivery,No Discount,157.0,23.0,0.0,Cloudy,Mobile App,34.0,2024-10-01,5.0
+97,C3454,R2505,2024-08-01 11:48:00,2024-08-01 13:32:00,237.0,30.0,Unknown,5% on App,74.0,38.0,0.0,Sunny,Mobile App,104.0,2024-08-01,11.0
+98,C9996,R2853,,,438.0,50.0,Cash on Delivery,50 off Promo,196.0,33.0,0.0,Sunny,Website,,,
+99,C3731,R2363,2024-06-02 03:29:00,2024-06-02 04:39:00,636.0,20.0,Credit Card,15% New User,88.0,24.0,0.0,Sunny,Partner App,70.0,2024-06-02,3.0
+100,C9154,R2279,,,167.0,50.0,Digital Wallet,No Discount,168.0,28.0,0.0,Humid,Mobile App,,,
+101,C6056,R2592,2024-10-01 06:15:00,2024-10-01 06:46:00,1696.0,30.0,Credit Card,5% on App,128.0,17.0,0.0,Humid,Mobile App,31.0,2024-10-01,6.0
+102,C9110,R2713,,,1664.0,30.0,Cash on Delivery,No Discount,129.0,43.0,0.0,Rainy,Mobile App,,,
+103,C4840,R2157,,,482.0,40.0,Cash on Delivery,15% New User,128.0,11.0,0.0,Sunny,Website,,,
+104,C2028,R2631,,,118.0,50.0,Credit Card,No Discount,153.0,36.0,0.0,Humid,Website,,,
+105,C8385,R2058,,,782.0,40.0,Digital Wallet,No Discount,123.0,19.0,0.0,Rainy,Mobile App,,,
+106,C1502,R2726,,,1573.0,0.0,Cash on Delivery,10%,117.0,44.0,0.0,Rainy,Website,,,
+107,C7910,R2127,2024-12-01 04:01:00,2024-12-01 05:39:00,173.0,40.0,Cash on Delivery,No Discount,196.0,32.0,50.0,Cloudy,Mobile App,98.0,2024-12-01,4.0
+108,C7938,R2735,2024-06-01 17:59:00,2024-06-01 18:37:00,672.0,20.0,Digital Wallet,50 off Promo,77.0,17.0,0.0,Sunny,Mobile App,38.0,2024-06-01,17.0
+109,C5488,R2720,,,1038.0,20.0,Cash on Delivery,5% on App,172.0,37.0,100.0,Sunny,Partner App,,,
+110,C1206,R2881,,,1788.0,50.0,Credit Card,10%,187.0,32.0,0.0,Humid,Mobile App,,,
+111,C6134,R2114,2024-01-02 08:37:00,2024-01-02 09:32:00,1399.0,40.0,Unknown,5% on App,132.0,13.0,150.0,Cloudy,Mobile App,55.0,2024-01-02,8.0
+112,C6977,R2208,2024-06-01 04:37:00,2024-06-01 06:28:00,1171.0,50.0,Cash on Delivery,5% on App,79.0,23.0,0.0,Sunny,Mobile App,111.0,2024-06-01,4.0
+113,C8721,R2525,2024-01-01 07:57:00,2024-01-01 09:49:00,1040.0,30.0,Digital Wallet,15% New User,71.0,38.0,0.0,Sunny,Mobile App,112.0,2024-01-01,7.0
+114,C8035,R2520,2024-02-02 19:05:00,2024-02-02 19:37:00,954.0,20.0,Credit Card,15% New User,128.0,10.0,0.0,Cloudy,Partner App,32.0,2024-02-02,19.0
+115,C2484,R2551,2024-06-02 19:56:00,2024-06-02 21:38:00,750.0,50.0,Digital Wallet,10%,128.0,13.0,0.0,Sunny,Partner App,102.0,2024-06-02,19.0
+116,C8858,R2961,,,1745.0,30.0,Cash on Delivery,No Discount,154.0,41.0,0.0,Humid,Mobile App,,,
+117,C1863,R2236,,,1093.0,50.0,Cash on Delivery,15% New User,51.0,42.0,0.0,Rainy,Mobile App,,,
+118,C3790,R2280,2024-06-01 15:33:00,2024-06-01 17:05:00,794.0,40.0,Digital Wallet,15% New User,128.0,35.0,0.0,Rainy,Website,92.0,2024-06-01,15.0
+119,C8408,R2358,,,639.0,40.0,Digital Wallet,5% on App,55.0,26.0,50.0,Cloudy,Mobile App,,,
+120,C9755,R2200,,,1832.0,40.0,Digital Wallet,10%,156.0,48.0,100.0,Cloudy,Partner App,,,
+121,C6116,R2757,2024-04-01 15:50:00,2024-04-01 16:53:00,1314.0,40.0,Unknown,5% on App,172.0,32.0,50.0,Cloudy,Mobile App,63.0,2024-04-01,15.0
+122,C7019,R2277,2024-05-02 05:55:00,2024-05-02 07:33:00,1438.0,0.0,Cash on Delivery,50 off Promo,51.0,30.0,0.0,Cloudy,Mobile App,98.0,2024-05-02,5.0
+123,C2757,R2234,2024-06-02 09:28:00,2024-06-02 10:12:00,1000.0,30.0,Digital Wallet,5% on App,160.0,24.0,0.0,Sunny,Website,44.0,2024-06-02,9.0
+124,C8574,R2493,2024-02-01 04:09:00,2024-02-01 05:25:00,1686.0,30.0,Cash on Delivery,50 off Promo,51.0,22.0,0.0,Cloudy,Mobile App,76.0,2024-02-01,4.0
+125,C7374,R2003,,,1784.0,40.0,Credit Card,No Discount,142.0,11.0,150.0,Sunny,Mobile App,,,
+126,C7892,R2665,2024-03-02 22:03:00,2024-03-02 23:55:00,879.0,0.0,Credit Card,No Discount,150.0,28.0,0.0,Cloudy,Mobile App,112.0,2024-03-02,22.0
+127,C2678,R2441,2024-03-02 03:46:00,2024-03-02 04:43:00,1685.0,40.0,Credit Card,50 off Promo,146.0,33.0,0.0,Sunny,Mobile App,57.0,2024-03-02,3.0
+128,C4242,R2028,,,1881.0,0.0,Unknown,50 off Promo,160.0,33.0,100.0,Sunny,Mobile App,,,
+129,C5636,R2108,2024-02-01 19:54:00,2024-02-01 20:27:00,1236.0,40.0,Cash on Delivery,No Discount,55.0,20.0,0.0,Sunny,Mobile App,33.0,2024-02-01,19.0
+130,C2059,R2609,2024-08-01 08:14:00,2024-08-01 10:11:00,269.0,30.0,Credit Card,50 off Promo,176.0,31.0,0.0,Cloudy,Partner App,117.0,2024-08-01,8.0
+131,C7668,R2726,,,1040.0,20.0,Credit Card,10%,153.0,24.0,50.0,Sunny,Partner App,,,
+132,C4157,R2804,2024-06-01 08:33:00,2024-06-01 09:47:00,1801.0,50.0,Digital Wallet,No Discount,196.0,19.0,150.0,Humid,Mobile App,74.0,2024-06-01,8.0
+133,C6915,R2074,,,1137.0,40.0,Credit Card,No Discount,50.0,50.0,150.0,Cloudy,Mobile App,,,
+134,C3693,R2837,,,1838.0,30.0,Digital Wallet,50 off Promo,82.0,36.0,0.0,Sunny,Website,,,
+135,C4627,R2145,,,387.0,50.0,Credit Card,15% New User,89.0,18.0,100.0,Cloudy,Partner App,,,
+136,C6450,R2127,2024-06-02 05:25:00,2024-06-02 06:31:00,288.0,20.0,Credit Card,15% New User,81.0,37.0,100.0,Sunny,Mobile App,66.0,2024-06-02,5.0
+137,C2663,R2852,,,1013.0,40.0,Digital Wallet,50 off Promo,66.0,10.0,0.0,Humid,Mobile App,,,
+138,C6592,R2041,2024-12-01 07:41:00,2024-12-01 08:19:00,1040.0,50.0,Credit Card,10%,175.0,26.0,50.0,Cloudy,Mobile App,38.0,2024-12-01,7.0
+139,C8392,R2355,2024-02-02 16:58:00,2024-02-02 17:44:00,1040.0,40.0,Cash on Delivery,15% New User,57.0,40.0,0.0,Rainy,Mobile App,46.0,2024-02-02,16.0
+140,C2306,R2040,2024-09-01 14:14:00,2024-09-01 15:48:00,793.0,20.0,Cash on Delivery,50 off Promo,106.0,19.0,100.0,Sunny,Mobile App,94.0,2024-09-01,14.0
+141,C7776,R2933,2024-01-02 15:05:00,2024-01-02 15:37:00,1845.0,50.0,Credit Card,10%,91.0,46.0,0.0,Cloudy,Mobile App,32.0,2024-01-02,15.0
+142,C6864,R2033,,,987.0,20.0,Cash on Delivery,10%,147.0,38.0,0.0,Cloudy,Website,,,
+143,C8526,R2016,2024-08-01 21:36:00,2024-08-01 22:58:00,570.0,30.0,Digital Wallet,5% on App,186.0,27.0,0.0,Humid,Website,82.0,2024-08-01,21.0
+144,C9901,R2676,2024-01-02 17:05:00,2024-01-02 18:05:00,1198.0,20.0,Credit Card,10%,169.0,47.0,50.0,Cloudy,Website,60.0,2024-01-02,17.0
+145,C6575,R2152,,,376.0,40.0,Credit Card,15% New User,136.0,48.0,0.0,Cloudy,Mobile App,,,
+146,C6530,R2997,,,1039.0,30.0,Digital Wallet,15% New User,103.0,15.0,0.0,Sunny,Mobile App,,,
+147,C5413,R2377,2024-09-01 08:23:00,2024-09-01 09:22:00,1768.0,20.0,Digital Wallet,50 off Promo,133.0,49.0,0.0,Sunny,Website,59.0,2024-09-01,8.0
+148,C4748,R2587,2024-05-02 08:28:00,2024-05-02 09:07:00,1466.0,30.0,Digital Wallet,50 off Promo,74.0,21.0,150.0,Cloudy,Website,39.0,2024-05-02,8.0
+149,C1663,R2598,,,1548.0,30.0,Unknown,10%,116.0,23.0,0.0,Cloudy,Mobile App,,,
+150,C2998,R2628,2024-07-01 00:22:00,2024-07-01 02:20:00,1040.0,50.0,Digital Wallet,No Discount,95.0,19.0,50.0,Sunny,Partner App,118.0,2024-07-01,0.0
+151,C8994,R2873,,,1634.0,50.0,Digital Wallet,5% on App,71.0,29.0,0.0,Rainy,Mobile App,,,
+152,C2495,R2341,,,956.0,30.0,Cash on Delivery,No Discount,188.0,24.0,0.0,Humid,Partner App,,,
+153,C4304,R2980,2024-03-02 10:08:00,2024-03-02 10:52:00,1100.0,50.0,Cash on Delivery,10%,57.0,40.0,0.0,Sunny,Mobile App,44.0,2024-03-02,10.0
+154,C4763,R2026,2024-12-01 08:54:00,2024-12-01 10:19:00,1305.0,20.0,Credit Card,10%,128.0,16.0,0.0,Cloudy,Mobile App,85.0,2024-12-01,8.0
+155,C6232,R2824,2024-01-01 10:05:00,2024-01-01 11:48:00,557.0,30.0,Cash on Delivery,No Discount,98.0,50.0,0.0,Sunny,Mobile App,103.0,2024-01-01,10.0
+156,C2853,R2286,,,1017.0,40.0,Cash on Delivery,5% on App,95.0,19.0,0.0,Rainy,Mobile App,,,
+157,C7585,R2645,2024-02-01 19:28:00,2024-02-01 20:44:00,1974.0,20.0,Digital Wallet,No Discount,87.0,19.0,0.0,Sunny,Mobile App,76.0,2024-02-01,19.0
+158,C2291,R2730,2024-06-02 14:45:00,2024-06-02 16:41:00,932.0,20.0,Digital Wallet,50 off Promo,185.0,48.0,0.0,Rainy,Mobile App,116.0,2024-06-02,14.0
+159,C4581,R2167,,,1187.0,20.0,Cash on Delivery,15% New User,103.0,37.0,50.0,Rainy,Mobile App,,,
+160,C8554,R2609,2024-03-02 10:01:00,2024-03-02 11:23:00,938.0,40.0,Cash on Delivery,50 off Promo,141.0,39.0,0.0,Rainy,Website,82.0,2024-03-02,10.0
+161,C8280,R2267,2024-05-01 13:36:00,2024-05-01 14:06:00,1383.0,0.0,Cash on Delivery,No Discount,89.0,46.0,0.0,Sunny,Mobile App,30.0,2024-05-01,13.0
+162,C2636,R2748,,,292.0,50.0,Unknown,10%,83.0,12.0,0.0,Humid,Mobile App,,,
+163,C4696,R2820,2024-01-02 16:09:00,2024-01-02 17:36:00,1778.0,30.0,Credit Card,5% on App,145.0,24.0,100.0,Sunny,Website,87.0,2024-01-02,16.0
+164,C1698,R2454,,,715.0,0.0,Credit Card,No Discount,128.0,30.0,150.0,Sunny,Mobile App,,,
+165,C5737,R2905,,,505.0,30.0,Cash on Delivery,5% on App,176.0,46.0,100.0,Cloudy,Mobile App,,,
+166,C1854,R2684,,,1849.0,50.0,Cash on Delivery,No Discount,66.0,21.0,0.0,Sunny,Partner App,,,
+167,C9164,R2400,,,1877.0,40.0,Credit Card,50 off Promo,159.0,13.0,0.0,Rainy,Website,,,
+168,C6855,R2921,,,1042.0,20.0,Credit Card,50 off Promo,101.0,18.0,0.0,Rainy,Mobile App,,,
+169,C8392,R2980,2024-03-02 01:13:00,2024-03-02 02:08:00,820.0,20.0,Cash on Delivery,No Discount,167.0,48.0,0.0,Sunny,Website,55.0,2024-03-02,1.0
+170,C7528,R2475,2024-08-01 16:34:00,2024-08-01 17:30:00,192.0,40.0,Digital Wallet,5% on App,58.0,37.0,0.0,Humid,Mobile App,56.0,2024-08-01,16.0
+171,C6249,R2701,,,529.0,0.0,Credit Card,No Discount,82.0,32.0,150.0,Sunny,Mobile App,,,
+172,C6172,R2633,2024-02-02 05:17:00,2024-02-02 06:01:00,753.0,0.0,Cash on Delivery,10%,162.0,49.0,0.0,Cloudy,Website,44.0,2024-02-02,5.0
+173,C2707,R2557,,,1557.0,30.0,Cash on Delivery,50 off Promo,198.0,31.0,0.0,Sunny,Mobile App,,,
+174,C6791,R2575,2024-12-01 21:40:00,2024-12-01 22:10:00,1527.0,40.0,Digital Wallet,10%,134.0,33.0,0.0,Humid,Website,30.0,2024-12-01,21.0
+175,C6535,R2129,2024-11-01 04:28:00,2024-11-01 05:57:00,533.0,0.0,Cash on Delivery,50 off Promo,59.0,35.0,50.0,Sunny,Mobile App,89.0,2024-11-01,4.0
+176,C5931,R2821,2024-05-01 03:38:00,2024-05-01 05:04:00,1235.0,40.0,Cash on Delivery,50 off Promo,55.0,39.0,150.0,Sunny,Website,86.0,2024-05-01,3.0
+177,C4510,R2362,2024-05-02 03:38:00,2024-05-02 04:10:00,474.0,50.0,Credit Card,15% New User,164.0,42.0,0.0,Cloudy,Mobile App,32.0,2024-05-02,3.0
+178,C1202,R2704,2024-01-01 22:12:00,2024-01-01 22:59:00,1182.0,20.0,Unknown,10%,170.0,25.0,0.0,Humid,Mobile App,47.0,2024-01-01,22.0
+179,C5218,R2818,2024-08-01 08:08:00,2024-08-01 09:29:00,1166.0,20.0,Digital Wallet,10%,190.0,31.0,0.0,Humid,Mobile App,81.0,2024-08-01,8.0
+180,C9958,R2692,,,306.0,20.0,Digital Wallet,15% New User,114.0,27.0,0.0,Rainy,Mobile App,,,
+181,C5389,R2291,,,879.0,40.0,Cash on Delivery,5% on App,128.0,16.0,0.0,Humid,Website,,,
+182,C3327,R2370,,,1419.0,40.0,Credit Card,10%,106.0,30.0,0.0,Humid,Mobile App,,,
+183,C9004,R2793,,,1241.0,30.0,Digital Wallet,No Discount,95.0,17.0,0.0,Cloudy,Mobile App,,,
+184,C3931,R2028,,,1040.0,20.0,Digital Wallet,No Discount,185.0,15.0,50.0,Sunny,Mobile App,,,
+185,C8777,R2148,,,1345.0,30.0,Digital Wallet,10%,59.0,39.0,0.0,Rainy,Mobile App,,,
+186,C1197,R2778,,,265.0,30.0,Cash on Delivery,5% on App,162.0,48.0,0.0,Rainy,Website,,,
+187,C8125,R2295,2024-03-01 14:30:00,2024-03-01 15:21:00,742.0,30.0,Credit Card,10%,188.0,32.0,0.0,Sunny,Mobile App,51.0,2024-03-01,14.0
+188,C2930,R2010,,,1279.0,30.0,Digital Wallet,50 off Promo,61.0,41.0,0.0,Sunny,Partner App,,,
+189,C7287,R2511,,,1307.0,50.0,Credit Card,No Discount,187.0,31.0,0.0,Rainy,Mobile App,,,
+190,C9800,R2675,,,189.0,30.0,Digital Wallet,15% New User,60.0,18.0,0.0,Sunny,Mobile App,,,
+191,C5282,R2112,2024-03-02 02:51:00,2024-03-02 04:27:00,1217.0,40.0,Digital Wallet,50 off Promo,167.0,30.0,0.0,Humid,Mobile App,96.0,2024-03-02,2.0
+192,C3511,R2186,2024-09-01 15:36:00,2024-09-01 17:28:00,112.0,30.0,Credit Card,5% on App,88.0,16.0,0.0,Sunny,Mobile App,112.0,2024-09-01,15.0
+193,C1659,R2806,,,1072.0,20.0,Credit Card,50 off Promo,102.0,18.0,0.0,Sunny,Partner App,,,
+194,C3811,R2743,,,1957.0,30.0,Credit Card,50 off Promo,105.0,22.0,0.0,Rainy,Partner App,,,
+195,C8098,R2226,,,904.0,0.0,Cash on Delivery,5% on App,153.0,12.0,0.0,Sunny,Partner App,,,
+196,C7546,R2309,,,1044.0,20.0,Digital Wallet,50 off Promo,178.0,44.0,0.0,Sunny,Mobile App,,,
+197,C2986,R2097,,,841.0,0.0,Cash on Delivery,15% New User,105.0,42.0,50.0,Cloudy,Mobile App,,,
+198,C9338,R2054,,,1957.0,20.0,Credit Card,10%,167.0,30.0,0.0,Humid,Mobile App,,,
+199,C3911,R2622,,,1927.0,40.0,Digital Wallet,50 off Promo,181.0,40.0,0.0,Sunny,Mobile App,,,
+200,C2734,R2663,,,1561.0,40.0,Cash on Delivery,15% New User,79.0,43.0,150.0,Sunny,Website,,,
+201,C2843,R2757,2024-05-01 16:26:00,2024-05-01 18:08:00,1661.0,40.0,Digital Wallet,10%,61.0,41.0,0.0,Rainy,Mobile App,102.0,2024-05-01,16.0
+202,C9680,R2405,,,1710.0,0.0,Cash on Delivery,10%,84.0,44.0,0.0,Humid,Mobile App,,,
+203,C3976,R2068,2024-07-01 14:38:00,2024-07-01 15:44:00,975.0,50.0,Credit Card,50 off Promo,126.0,24.0,150.0,Cloudy,Website,66.0,2024-07-01,14.0
+204,C2959,R2311,,,1934.0,20.0,Cash on Delivery,15% New User,151.0,41.0,0.0,Sunny,Website,,,
+205,C6759,R2288,2024-12-01 16:09:00,2024-12-01 17:49:00,1273.0,40.0,Digital Wallet,50 off Promo,136.0,15.0,0.0,Sunny,Mobile App,100.0,2024-12-01,16.0
+206,C7694,R2761,,,759.0,30.0,Unknown,5% on App,101.0,30.0,0.0,Sunny,Mobile App,,,
+207,C3385,R2547,,,1131.0,0.0,Digital Wallet,10%,129.0,42.0,0.0,Sunny,Mobile App,,,
+208,C5736,R2750,,,1040.0,50.0,Digital Wallet,50 off Promo,184.0,41.0,0.0,Rainy,Mobile App,,,
+209,C2802,R2147,2024-02-02 04:04:00,2024-02-02 04:54:00,395.0,0.0,Credit Card,10%,71.0,28.0,0.0,Sunny,Mobile App,50.0,2024-02-02,4.0
+210,C9155,R2466,,,1085.0,20.0,Cash on Delivery,15% New User,124.0,42.0,0.0,Cloudy,Mobile App,,,
+211,C9120,R2738,2024-06-02 02:32:00,2024-06-02 03:45:00,1025.0,50.0,Credit Card,No Discount,107.0,37.0,0.0,Rainy,Website,73.0,2024-06-02,2.0
+212,C7616,R2243,2024-02-02 12:47:00,2024-02-02 14:14:00,1844.0,50.0,Credit Card,50 off Promo,142.0,40.0,150.0,Cloudy,Website,87.0,2024-02-02,12.0
+213,C6534,R2490,2024-07-01 08:28:00,2024-07-01 09:41:00,739.0,0.0,Credit Card,50 off Promo,152.0,30.0,0.0,Sunny,Mobile App,73.0,2024-07-01,8.0
+214,C5061,R2848,,,439.0,40.0,Digital Wallet,10%,189.0,43.0,0.0,Rainy,Mobile App,,,
+215,C1262,R2957,2024-10-01 20:15:00,2024-10-01 21:18:00,727.0,20.0,Digital Wallet,15% New User,56.0,24.0,0.0,Rainy,Mobile App,63.0,2024-10-01,20.0
+216,C7287,R2506,2024-06-02 03:16:00,2024-06-02 04:10:00,538.0,30.0,Digital Wallet,5% on App,177.0,23.0,0.0,Rainy,Mobile App,54.0,2024-06-02,3.0
+217,C9815,R2364,2024-12-01 10:17:00,2024-12-01 10:50:00,1267.0,30.0,Cash on Delivery,15% New User,104.0,28.0,0.0,Sunny,Mobile App,33.0,2024-12-01,10.0
+218,C3049,R2481,2024-01-01 16:26:00,2024-01-01 17:59:00,1041.0,0.0,Digital Wallet,50 off Promo,155.0,24.0,0.0,Sunny,Mobile App,93.0,2024-01-01,16.0
+219,C6423,R2200,,,929.0,20.0,Cash on Delivery,5% on App,111.0,15.0,0.0,Humid,Mobile App,,,
+220,C5548,R2153,,,1870.0,20.0,Digital Wallet,15% New User,139.0,18.0,0.0,Sunny,Mobile App,,,
+221,C4108,R2449,,,618.0,0.0,Digital Wallet,No Discount,147.0,46.0,0.0,Sunny,Mobile App,,,
+222,C8158,R2500,,,1075.0,20.0,Credit Card,10%,126.0,29.0,0.0,Cloudy,Mobile App,,,
+223,C8400,R2072,,,1168.0,40.0,Unknown,15% New User,168.0,43.0,0.0,Rainy,Partner App,,,
+224,C4170,R2712,2024-10-01 12:42:00,2024-10-01 14:34:00,1054.0,0.0,Credit Card,15% New User,85.0,47.0,0.0,Humid,Mobile App,112.0,2024-10-01,12.0
+225,C3255,R2295,2024-04-02 15:38:00,2024-04-02 16:13:00,1362.0,40.0,Cash on Delivery,No Discount,138.0,35.0,0.0,Sunny,Mobile App,35.0,2024-04-02,15.0
+226,C2154,R2016,2024-03-02 04:29:00,2024-03-02 05:17:00,1051.0,20.0,Cash on Delivery,50 off Promo,194.0,27.0,150.0,Humid,Partner App,48.0,2024-03-02,4.0
+227,C5499,R2640,2024-03-01 23:48:00,2024-04-01 01:16:00,1043.0,0.0,Digital Wallet,10%,179.0,37.0,0.0,Sunny,Mobile App,43288.0,2024-03-01,23.0
+228,C7295,R2216,2024-12-01 01:19:00,2024-12-01 02:41:00,254.0,20.0,Cash on Delivery,15% New User,190.0,18.0,0.0,Cloudy,Mobile App,82.0,2024-12-01,1.0
+229,C7197,R2060,,,1304.0,0.0,Digital Wallet,5% on App,142.0,41.0,0.0,Cloudy,Partner App,,,
+230,C2648,R2938,,,1338.0,20.0,Cash on Delivery,15% New User,163.0,15.0,0.0,Sunny,Mobile App,,,
+231,C6539,R2615,2024-09-01 03:57:00,2024-09-01 04:36:00,187.0,40.0,Cash on Delivery,10%,77.0,23.0,0.0,Sunny,Mobile App,39.0,2024-09-01,3.0
+232,C5199,R2041,2024-01-02 00:12:00,2024-01-02 01:48:00,1379.0,40.0,Unknown,15% New User,192.0,37.0,0.0,Cloudy,Mobile App,96.0,2024-01-02,0.0
+233,C9445,R2024,2024-04-02 11:02:00,2024-04-02 12:09:00,1634.0,20.0,Credit Card,No Discount,82.0,33.0,0.0,Humid,Mobile App,67.0,2024-04-02,11.0
+234,C3557,R2038,2024-09-01 15:46:00,2024-09-01 16:44:00,1196.0,0.0,Cash on Delivery,15% New User,69.0,22.0,0.0,Cloudy,Mobile App,58.0,2024-09-01,15.0
+235,C6592,R2802,2024-02-02 06:41:00,2024-02-02 07:25:00,1030.0,30.0,Credit Card,15% New User,189.0,21.0,0.0,Humid,Mobile App,44.0,2024-02-02,6.0
+236,C1098,R2130,,,278.0,40.0,Credit Card,5% on App,150.0,28.0,0.0,Rainy,Mobile App,,,
+237,C3200,R2497,2024-02-01 16:08:00,2024-02-01 17:00:00,311.0,40.0,Cash on Delivery,No Discount,72.0,30.0,0.0,Cloudy,Mobile App,52.0,2024-02-01,16.0
+238,C3961,R2228,2024-05-01 21:50:00,2024-05-01 23:41:00,1928.0,30.0,Digital Wallet,No Discount,161.0,36.0,0.0,Rainy,Mobile App,111.0,2024-05-01,21.0
+239,C5973,R2107,2024-07-02 19:42:00,2024-07-02 20:57:00,1357.0,20.0,Digital Wallet,15% New User,63.0,30.0,0.0,Sunny,Mobile App,75.0,2024-07-02,19.0
+240,C5433,R2171,2024-07-02 17:42:00,2024-07-02 19:34:00,564.0,0.0,Digital Wallet,5% on App,140.0,33.0,0.0,Sunny,Mobile App,112.0,2024-07-02,17.0
+241,C3869,R2434,,,1874.0,20.0,Cash on Delivery,15% New User,126.0,35.0,0.0,Rainy,Partner App,,,
+242,C1956,R2477,,,1346.0,50.0,Digital Wallet,15% New User,134.0,37.0,100.0,Rainy,Mobile App,,,
+243,C9352,R2101,2024-09-01 02:32:00,2024-09-01 03:11:00,730.0,40.0,Credit Card,10%,158.0,27.0,0.0,Sunny,Mobile App,39.0,2024-09-01,2.0
+244,C6699,R2865,2024-09-01 02:09:00,2024-09-01 03:25:00,1040.0,50.0,Digital Wallet,10%,80.0,45.0,50.0,Cloudy,Mobile App,76.0,2024-09-01,2.0
+245,C7944,R2523,,,1387.0,40.0,Cash on Delivery,5% on App,171.0,38.0,50.0,Cloudy,Mobile App,,,
+246,C5493,R2274,2024-01-01 23:59:00,2024-02-01 01:23:00,1330.0,40.0,Digital Wallet,50 off Promo,156.0,30.0,0.0,Humid,Mobile App,43284.0,2024-01-01,23.0
+247,C5911,R2612,,,706.0,50.0,Credit Card,10%,103.0,13.0,0.0,Cloudy,Mobile App,,,
+248,C4987,R2043,2024-09-01 17:42:00,2024-09-01 19:18:00,984.0,50.0,Cash on Delivery,50 off Promo,182.0,38.0,0.0,Cloudy,Mobile App,96.0,2024-09-01,17.0
+249,C7015,R2954,,,1857.0,20.0,Digital Wallet,No Discount,128.0,13.0,0.0,Sunny,Partner App,,,
+250,C2218,R2816,2024-03-01 00:40:00,2024-03-01 02:04:00,465.0,50.0,Cash on Delivery,10%,92.0,19.0,100.0,Cloudy,Partner App,84.0,2024-03-01,0.0
+251,C5496,R2956,2024-07-02 05:58:00,2024-07-02 07:47:00,375.0,20.0,Cash on Delivery,10%,138.0,34.0,0.0,Rainy,Mobile App,109.0,2024-07-02,5.0
+252,C5735,R2016,2024-01-01 17:40:00,2024-01-01 18:40:00,479.0,20.0,Cash on Delivery,5% on App,128.0,40.0,0.0,Humid,Mobile App,60.0,2024-01-01,17.0
+253,C5555,R2329,2024-04-01 01:49:00,2024-04-01 03:32:00,1866.0,20.0,Digital Wallet,50 off Promo,148.0,12.0,0.0,Cloudy,Mobile App,103.0,2024-04-01,1.0
+254,C9050,R2568,,,1432.0,40.0,Cash on Delivery,10%,128.0,30.0,0.0,Sunny,Mobile App,,,
+255,C4446,R2822,,,1754.0,40.0,Unknown,10%,128.0,34.0,0.0,Sunny,Mobile App,,,
+256,C2045,R2496,,,1391.0,50.0,Credit Card,5% on App,116.0,15.0,0.0,Rainy,Partner App,,,
+257,C7893,R2814,2024-02-02 17:11:00,2024-02-02 18:08:00,1044.0,40.0,Digital Wallet,5% on App,111.0,35.0,100.0,Rainy,Website,57.0,2024-02-02,17.0
+258,C2693,R2011,2024-04-02 23:11:00,2024-04-02 23:59:00,1908.0,50.0,Credit Card,50 off Promo,158.0,17.0,0.0,Sunny,Website,48.0,2024-04-02,23.0
+259,C4436,R2317,2024-07-02 19:04:00,2024-07-02 21:00:00,1187.0,30.0,Digital Wallet,No Discount,86.0,44.0,0.0,Sunny,Mobile App,116.0,2024-07-02,19.0
+260,C9754,R2591,2024-02-01 19:14:00,2024-02-01 20:03:00,909.0,0.0,Cash on Delivery,No Discount,168.0,36.0,0.0,Cloudy,Partner App,49.0,2024-02-01,19.0
+261,C6895,R2215,2024-04-02 18:17:00,2024-04-02 18:59:00,1473.0,0.0,Digital Wallet,15% New User,135.0,34.0,0.0,Sunny,Mobile App,42.0,2024-04-02,18.0
+262,C4354,R2338,2024-08-01 07:37:00,2024-08-01 09:23:00,1024.0,50.0,Cash on Delivery,No Discount,175.0,30.0,0.0,Rainy,Mobile App,106.0,2024-08-01,7.0
+263,C1225,R2775,2024-07-01 05:00:00,2024-07-01 06:12:00,593.0,40.0,Credit Card,50 off Promo,185.0,10.0,0.0,Sunny,Mobile App,72.0,2024-07-01,5.0
+264,C5893,R2990,,,1646.0,40.0,Digital Wallet,10%,101.0,48.0,150.0,Sunny,Partner App,,,
+265,C8022,R2660,,,1040.0,30.0,Cash on Delivery,50 off Promo,140.0,12.0,100.0,Humid,Mobile App,,,
+266,C6600,R2080,,,1194.0,30.0,Credit Card,50 off Promo,82.0,13.0,0.0,Sunny,Website,,,
+267,C8996,R2726,,,1040.0,50.0,Credit Card,No Discount,130.0,50.0,0.0,Sunny,Mobile App,,,
+268,C8683,R2484,,,669.0,30.0,Digital Wallet,10%,91.0,46.0,0.0,Sunny,Partner App,,,
+269,C5642,R2373,2024-07-01 13:29:00,2024-07-01 14:48:00,1925.0,30.0,Credit Card,No Discount,161.0,24.0,0.0,Sunny,Mobile App,79.0,2024-07-01,13.0
+270,C8679,R2975,,,862.0,50.0,Cash on Delivery,10%,175.0,17.0,0.0,Sunny,Mobile App,,,
+271,C9208,R2709,2024-12-01 12:09:00,2024-12-01 14:01:00,375.0,40.0,Credit Card,No Discount,185.0,47.0,0.0,Sunny,Partner App,112.0,2024-12-01,12.0
+272,C8339,R2199,2024-01-02 08:40:00,2024-01-02 09:13:00,149.0,30.0,Credit Card,15% New User,200.0,28.0,0.0,Sunny,Mobile App,33.0,2024-01-02,8.0
+273,C3205,R2536,2024-03-01 10:50:00,2024-03-01 11:41:00,1481.0,30.0,Cash on Delivery,No Discount,155.0,35.0,0.0,Sunny,Mobile App,51.0,2024-03-01,10.0
+274,C2069,R2465,,,827.0,40.0,Credit Card,50 off Promo,174.0,48.0,100.0,Cloudy,Mobile App,,,
+275,C4444,R2088,,,1005.0,0.0,Credit Card,15% New User,162.0,19.0,0.0,Rainy,Mobile App,,,
+276,C2060,R2267,,,1040.0,50.0,Credit Card,5% on App,113.0,47.0,100.0,Sunny,Mobile App,,,
+277,C3327,R2654,,,663.0,50.0,Credit Card,50 off Promo,172.0,23.0,0.0,Sunny,Mobile App,,,
+278,C4420,R2570,2024-07-01 12:01:00,2024-07-01 13:12:00,1040.0,40.0,Cash on Delivery,15% New User,163.0,50.0,150.0,Cloudy,Mobile App,71.0,2024-07-01,12.0
+279,C1301,R2921,2024-07-01 00:59:00,2024-07-01 02:08:00,584.0,0.0,Credit Card,50 off Promo,69.0,28.0,0.0,Humid,Partner App,69.0,2024-07-01,0.0
+280,C1606,R2488,2024-01-02 06:56:00,2024-01-02 07:37:00,1207.0,0.0,Cash on Delivery,10%,65.0,39.0,0.0,Humid,Mobile App,41.0,2024-01-02,6.0
+281,C4170,R2876,,,1928.0,40.0,Credit Card,15% New User,194.0,14.0,0.0,Sunny,Mobile App,,,
+282,C1699,R2537,2024-01-01 20:56:00,2024-01-01 21:53:00,1761.0,20.0,Credit Card,10%,68.0,40.0,150.0,Sunny,Mobile App,57.0,2024-01-01,20.0
+283,C6088,R2046,,,1040.0,50.0,Credit Card,10%,169.0,16.0,0.0,Sunny,Mobile App,,,
+284,C1190,R2287,,,683.0,50.0,Credit Card,15% New User,128.0,28.0,150.0,Sunny,Mobile App,,,
+285,C1980,R2777,,,1419.0,30.0,Cash on Delivery,No Discount,87.0,30.0,0.0,Cloudy,Partner App,,,
+286,C3975,R2015,,,335.0,40.0,Cash on Delivery,15% New User,142.0,48.0,0.0,Cloudy,Partner App,,,
+287,C7102,R2710,2024-07-02 21:19:00,2024-07-02 22:55:00,155.0,30.0,Cash on Delivery,No Discount,154.0,33.0,50.0,Sunny,Mobile App,96.0,2024-07-02,21.0
+288,C2184,R2400,,,459.0,30.0,Digital Wallet,50 off Promo,149.0,43.0,50.0,Sunny,Mobile App,,,
+289,C4327,R2918,,,209.0,0.0,Credit Card,50 off Promo,139.0,32.0,0.0,Cloudy,Mobile App,,,
+290,C4394,R2793,,,291.0,50.0,Unknown,15% New User,93.0,49.0,50.0,Sunny,Mobile App,,,
+291,C9319,R2980,,,1003.0,30.0,Cash on Delivery,50 off Promo,125.0,15.0,100.0,Rainy,Mobile App,,,
+292,C2816,R2085,,,1216.0,0.0,Digital Wallet,5% on App,194.0,47.0,0.0,Sunny,Mobile App,,,
+293,C6854,R2249,,,961.0,40.0,Credit Card,10%,128.0,50.0,0.0,Humid,Mobile App,,,
+294,C7709,R2390,,,667.0,30.0,Cash on Delivery,No Discount,122.0,45.0,0.0,Sunny,Mobile App,,,
+295,C1569,R2781,,,1183.0,50.0,Credit Card,No Discount,189.0,36.0,150.0,Rainy,Mobile App,,,
+296,C6442,R2334,2024-03-01 17:06:00,2024-03-01 19:01:00,749.0,30.0,Credit Card,50 off Promo,145.0,30.0,150.0,Humid,Mobile App,115.0,2024-03-01,17.0
+297,C2895,R2628,,,138.0,40.0,Cash on Delivery,No Discount,138.0,14.0,0.0,Humid,Mobile App,,,
+298,C3733,R2518,,,1663.0,30.0,Cash on Delivery,10%,152.0,26.0,0.0,Rainy,Mobile App,,,
+299,C4863,R2136,2024-06-01 19:12:00,2024-06-01 20:45:00,1172.0,50.0,Credit Card,10%,195.0,30.0,100.0,Rainy,Website,93.0,2024-06-01,19.0
+300,C8455,R2882,2024-03-02 08:29:00,2024-03-02 10:17:00,1543.0,0.0,Credit Card,50 off Promo,55.0,36.0,0.0,Cloudy,Mobile App,108.0,2024-03-02,8.0
+301,C5014,R2687,2024-01-02 19:36:00,2024-01-02 21:31:00,736.0,50.0,Cash on Delivery,5% on App,171.0,24.0,0.0,Rainy,Mobile App,115.0,2024-01-02,19.0
+302,C2686,R2839,2024-03-01 06:14:00,2024-03-01 07:23:00,1136.0,0.0,Credit Card,5% on App,165.0,22.0,0.0,Sunny,Mobile App,69.0,2024-03-01,6.0
+303,C4009,R2497,,,135.0,20.0,Credit Card,50 off Promo,111.0,20.0,50.0,Cloudy,Website,,,
+304,C8806,R2826,2024-06-01 21:58:00,2024-06-01 23:15:00,200.0,50.0,Cash on Delivery,50 off Promo,193.0,35.0,0.0,Cloudy,Mobile App,77.0,2024-06-01,21.0
+305,C1154,R2726,,,1917.0,50.0,Credit Card,No Discount,185.0,30.0,0.0,Humid,Website,,,
+306,C2409,R2476,2024-12-01 17:13:00,2024-12-01 18:54:00,1040.0,40.0,Credit Card,50 off Promo,138.0,37.0,150.0,Cloudy,Partner App,101.0,2024-12-01,17.0
+307,C1784,R2593,2024-11-01 00:49:00,2024-11-01 01:51:00,1639.0,30.0,Digital Wallet,5% on App,145.0,33.0,0.0,Sunny,Mobile App,62.0,2024-11-01,0.0
+308,C9096,R2222,2024-01-01 13:38:00,2024-01-01 14:51:00,1346.0,0.0,Cash on Delivery,50 off Promo,175.0,38.0,0.0,Cloudy,Mobile App,73.0,2024-01-01,13.0
+309,C8560,R2989,2024-05-02 08:57:00,2024-05-02 10:03:00,1461.0,0.0,Digital Wallet,No Discount,139.0,18.0,50.0,Sunny,Mobile App,66.0,2024-05-02,8.0
+310,C8343,R2371,2024-10-01 23:54:00,2024-11-01 01:52:00,265.0,40.0,Digital Wallet,No Discount,135.0,13.0,0.0,Sunny,Partner App,43318.0,2024-10-01,23.0
+311,C8206,R2934,2024-07-02 04:48:00,2024-07-02 05:53:00,482.0,40.0,Digital Wallet,No Discount,187.0,27.0,0.0,Cloudy,Mobile App,65.0,2024-07-02,4.0
+312,C6596,R2994,,,1979.0,30.0,Credit Card,No Discount,128.0,25.0,0.0,Cloudy,Partner App,,,
+313,C6801,R2401,2024-07-02 11:31:00,2024-07-02 13:28:00,1499.0,30.0,Credit Card,15% New User,125.0,42.0,0.0,Sunny,Mobile App,117.0,2024-07-02,11.0
+314,C3806,R2442,2024-02-02 05:57:00,2024-02-02 06:47:00,1594.0,50.0,Digital Wallet,50 off Promo,141.0,38.0,0.0,Sunny,Mobile App,50.0,2024-02-02,5.0
+315,C1537,R2489,2024-07-01 12:51:00,2024-07-01 13:22:00,889.0,20.0,Digital Wallet,10%,128.0,48.0,0.0,Sunny,Mobile App,31.0,2024-07-01,12.0
+316,C6986,R2614,,,1765.0,30.0,Digital Wallet,50 off Promo,197.0,19.0,50.0,Sunny,Mobile App,,,
+317,C2841,R2272,,,130.0,40.0,Credit Card,15% New User,182.0,18.0,0.0,Sunny,Mobile App,,,
+318,C9716,R2525,2024-03-01 09:09:00,2024-03-01 10:54:00,1498.0,30.0,Digital Wallet,No Discount,72.0,40.0,0.0,Rainy,Mobile App,105.0,2024-03-01,9.0
+319,C7971,R2158,,,110.0,0.0,Digital Wallet,15% New User,186.0,37.0,50.0,Sunny,Website,,,
+320,C6625,R2151,2024-09-01 22:12:00,2024-09-01 22:53:00,1425.0,20.0,Cash on Delivery,5% on App,107.0,12.0,0.0,Humid,Partner App,41.0,2024-09-01,22.0
+321,C3950,R2994,2024-06-02 02:33:00,2024-06-02 03:53:00,195.0,50.0,Cash on Delivery,5% on App,95.0,30.0,100.0,Humid,Mobile App,80.0,2024-06-02,2.0
+322,C8992,R2619,2024-03-02 11:03:00,2024-03-02 12:21:00,1313.0,0.0,Credit Card,50 off Promo,71.0,34.0,150.0,Cloudy,Mobile App,78.0,2024-03-02,11.0
+323,C5780,R2187,2024-09-01 14:11:00,2024-09-01 15:04:00,552.0,0.0,Cash on Delivery,50 off Promo,57.0,24.0,0.0,Sunny,Mobile App,53.0,2024-09-01,14.0
+324,C3368,R2812,,,291.0,20.0,Cash on Delivery,10%,172.0,11.0,0.0,Cloudy,Website,,,
+325,C7655,R2097,2024-07-01 06:33:00,2024-07-01 08:02:00,585.0,50.0,Cash on Delivery,10%,69.0,33.0,0.0,Rainy,Mobile App,89.0,2024-07-01,6.0
+326,C9173,R2130,2024-04-02 16:13:00,2024-04-02 16:53:00,1389.0,40.0,Credit Card,5% on App,128.0,23.0,50.0,Rainy,Partner App,40.0,2024-04-02,16.0
+327,C5495,R2804,,,1547.0,30.0,Cash on Delivery,No Discount,88.0,16.0,0.0,Rainy,Mobile App,,,
+328,C7002,R2170,2024-03-01 23:34:00,2024-04-01 01:15:00,1251.0,30.0,Credit Card,15% New User,86.0,45.0,0.0,Cloudy,Mobile App,43301.0,2024-03-01,23.0
+329,C7614,R2935,2024-02-01 02:06:00,2024-02-01 03:49:00,337.0,0.0,Digital Wallet,10%,124.0,33.0,0.0,Cloudy,Mobile App,103.0,2024-02-01,2.0
+330,C6919,R2985,,,1478.0,30.0,Cash on Delivery,10%,167.0,36.0,0.0,Sunny,Mobile App,,,
+331,C1853,R2182,,,1235.0,40.0,Unknown,No Discount,153.0,46.0,0.0,Rainy,Website,,,
+332,C5146,R2982,,,1951.0,30.0,Cash on Delivery,No Discount,80.0,47.0,0.0,Sunny,Mobile App,,,
+333,C4769,R2363,2024-03-01 15:38:00,2024-03-01 17:19:00,1569.0,50.0,Digital Wallet,50 off Promo,172.0,39.0,150.0,Rainy,Mobile App,101.0,2024-03-01,15.0
+334,C1574,R2038,2024-10-01 17:56:00,2024-10-01 19:38:00,1466.0,30.0,Credit Card,15% New User,103.0,36.0,0.0,Humid,Partner App,102.0,2024-10-01,17.0
+335,C2148,R2526,2024-03-01 05:45:00,2024-03-01 07:25:00,1268.0,40.0,Credit Card,No Discount,83.0,48.0,50.0,Sunny,Partner App,100.0,2024-03-01,5.0
+336,C7293,R2887,,,1188.0,40.0,Unknown,10%,171.0,24.0,0.0,Cloudy,Partner App,,,
+337,C7457,R2496,,,1370.0,40.0,Digital Wallet,10%,162.0,30.0,0.0,Sunny,Mobile App,,,
+338,C8509,R2515,,,834.0,50.0,Digital Wallet,5% on App,111.0,10.0,0.0,Rainy,Mobile App,,,
+339,C5777,R2348,,,1090.0,40.0,Unknown,No Discount,72.0,13.0,0.0,Sunny,Partner App,,,
+340,C4854,R2981,2024-03-02 19:40:00,2024-03-02 20:17:00,1613.0,0.0,Credit Card,No Discount,95.0,38.0,0.0,Humid,Mobile App,37.0,2024-03-02,19.0
+341,C3491,R2920,2024-05-02 02:18:00,2024-05-02 03:00:00,924.0,40.0,Digital Wallet,15% New User,105.0,10.0,0.0,Sunny,Mobile App,42.0,2024-05-02,2.0
+342,C4124,R2396,,,1562.0,30.0,Cash on Delivery,50 off Promo,184.0,31.0,0.0,Humid,Website,,,
+343,C6691,R2721,,,1040.0,30.0,Digital Wallet,10%,167.0,20.0,0.0,Rainy,Mobile App,,,
+344,C4051,R2160,,,280.0,30.0,Credit Card,50 off Promo,180.0,19.0,0.0,Cloudy,Mobile App,,,
+345,C1004,R2015,2024-05-02 22:45:00,2024-06-02 00:00:00,283.0,50.0,Unknown,10%,162.0,26.0,0.0,Rainy,Partner App,43275.0,2024-05-02,22.0
+346,C6222,R2492,2024-09-01 01:01:00,2024-09-01 01:45:00,325.0,30.0,Digital Wallet,10%,93.0,45.0,100.0,Rainy,Mobile App,44.0,2024-09-01,1.0
+347,C6315,R2425,,,876.0,50.0,Cash on Delivery,10%,177.0,35.0,0.0,Humid,Mobile App,,,
+348,C5869,R2107,,,889.0,50.0,Cash on Delivery,10%,157.0,30.0,100.0,Sunny,Mobile App,,,
+349,C1876,R2893,2024-04-02 15:55:00,2024-04-02 17:40:00,1212.0,40.0,Credit Card,10%,66.0,30.0,100.0,Cloudy,Mobile App,105.0,2024-04-02,15.0
+350,C8027,R2449,2024-07-02 17:01:00,2024-07-02 18:34:00,787.0,0.0,Cash on Delivery,5% on App,108.0,18.0,0.0,Sunny,Mobile App,93.0,2024-07-02,17.0
+351,C5142,R2310,2024-01-02 14:59:00,2024-01-02 16:20:00,629.0,40.0,Cash on Delivery,50 off Promo,187.0,20.0,0.0,Cloudy,Website,81.0,2024-01-02,14.0
+352,C7966,R2738,2024-03-01 08:47:00,2024-03-01 09:52:00,1494.0,40.0,Credit Card,5% on App,148.0,30.0,0.0,Sunny,Website,65.0,2024-03-01,8.0
+353,C8079,R2169,,,1071.0,50.0,Credit Card,5% on App,133.0,15.0,100.0,Cloudy,Mobile App,,,
+354,C8987,R2545,2024-07-01 10:20:00,2024-07-01 11:58:00,1035.0,30.0,Credit Card,No Discount,195.0,10.0,50.0,Cloudy,Mobile App,98.0,2024-07-01,10.0
+355,C7799,R2413,2024-07-02 00:59:00,2024-07-02 02:35:00,1522.0,30.0,Cash on Delivery,No Discount,94.0,30.0,0.0,Cloudy,Partner App,96.0,2024-07-02,0.0
+356,C5465,R2250,2024-05-01 16:02:00,2024-05-01 17:18:00,205.0,30.0,Cash on Delivery,No Discount,157.0,22.0,0.0,Cloudy,Mobile App,76.0,2024-05-01,16.0
+357,C1635,R2758,,,1394.0,40.0,Cash on Delivery,15% New User,111.0,31.0,0.0,Rainy,Mobile App,,,
+358,C2693,R2780,2024-05-01 08:52:00,2024-05-01 09:23:00,930.0,20.0,Credit Card,No Discount,108.0,40.0,0.0,Rainy,Mobile App,31.0,2024-05-01,8.0
+359,C5752,R2140,2024-02-01 08:21:00,2024-02-01 09:34:00,1626.0,20.0,Digital Wallet,50 off Promo,187.0,31.0,0.0,Cloudy,Mobile App,73.0,2024-02-01,8.0
+360,C9311,R2273,,,778.0,30.0,Cash on Delivery,5% on App,60.0,46.0,0.0,Cloudy,Mobile App,,,
+361,C1830,R2415,2024-12-01 10:05:00,2024-12-01 11:55:00,1648.0,20.0,Digital Wallet,50 off Promo,151.0,36.0,0.0,Humid,Mobile App,110.0,2024-12-01,10.0
+362,C6177,R2607,2024-02-02 16:11:00,2024-02-02 17:58:00,948.0,30.0,Credit Card,No Discount,119.0,23.0,0.0,Sunny,Mobile App,107.0,2024-02-02,16.0
+363,C9932,R2738,,,1155.0,50.0,Cash on Delivery,15% New User,172.0,14.0,150.0,Sunny,Mobile App,,,
+364,C9308,R2890,,,492.0,40.0,Digital Wallet,15% New User,83.0,45.0,0.0,Sunny,Mobile App,,,
+365,C6949,R2038,,,139.0,0.0,Cash on Delivery,5% on App,150.0,41.0,0.0,Rainy,Mobile App,,,
+366,C3838,R2813,,,759.0,40.0,Cash on Delivery,50 off Promo,128.0,43.0,100.0,Cloudy,Mobile App,,,
+367,C2150,R2028,2024-01-02 19:05:00,2024-01-02 20:10:00,1341.0,30.0,Cash on Delivery,10%,153.0,16.0,50.0,Rainy,Mobile App,65.0,2024-01-02,19.0
+368,C8560,R2957,2024-10-01 18:09:00,2024-10-01 19:41:00,1854.0,30.0,Digital Wallet,50 off Promo,89.0,19.0,50.0,Rainy,Mobile App,92.0,2024-10-01,18.0
+369,C2931,R2476,2024-02-01 21:59:00,2024-02-01 22:53:00,1080.0,40.0,Credit Card,No Discount,68.0,26.0,0.0,Sunny,Mobile App,54.0,2024-02-01,21.0
+370,C2664,R2317,,,1205.0,30.0,Cash on Delivery,10%,116.0,39.0,0.0,Humid,Mobile App,,,
+371,C2081,R2244,,,944.0,20.0,Credit Card,15% New User,131.0,30.0,0.0,Rainy,Mobile App,,,
+372,C1512,R2747,2024-06-02 08:23:00,2024-06-02 09:31:00,1843.0,20.0,Credit Card,5% on App,113.0,30.0,0.0,Sunny,Partner App,68.0,2024-06-02,8.0
+373,C8805,R2696,,,300.0,30.0,Digital Wallet,5% on App,132.0,30.0,0.0,Sunny,Mobile App,,,
+374,C6237,R2271,2024-06-01 17:12:00,2024-06-01 18:02:00,1040.0,30.0,Digital Wallet,15% New User,96.0,10.0,100.0,Sunny,Website,50.0,2024-06-01,17.0
+375,C1559,R2439,,,1967.0,20.0,Credit Card,No Discount,55.0,42.0,150.0,Sunny,Partner App,,,
+376,C4672,R2747,,,1551.0,30.0,Cash on Delivery,15% New User,65.0,47.0,0.0,Sunny,Mobile App,,,
+377,C8404,R2238,,,1161.0,30.0,Digital Wallet,No Discount,195.0,34.0,0.0,Humid,Mobile App,,,
+378,C4343,R2376,2024-05-02 02:44:00,2024-05-02 03:35:00,1334.0,40.0,Cash on Delivery,10%,88.0,30.0,0.0,Cloudy,Partner App,51.0,2024-05-02,2.0
+379,C5070,R2265,2024-01-02 19:03:00,2024-01-02 19:53:00,543.0,0.0,Cash on Delivery,15% New User,162.0,22.0,100.0,Sunny,Mobile App,50.0,2024-01-02,19.0
+380,C1580,R2925,2024-09-01 06:18:00,2024-09-01 06:48:00,1450.0,20.0,Cash on Delivery,No Discount,189.0,37.0,0.0,Rainy,Mobile App,30.0,2024-09-01,6.0
+381,C8004,R2920,,,860.0,40.0,Credit Card,10%,187.0,42.0,100.0,Cloudy,Mobile App,,,
+382,C9130,R2358,2024-10-01 00:50:00,2024-10-01 02:36:00,326.0,0.0,Cash on Delivery,15% New User,120.0,46.0,0.0,Humid,Mobile App,106.0,2024-10-01,0.0
+383,C4147,R2339,2024-04-01 03:30:00,2024-04-01 05:24:00,147.0,30.0,Credit Card,5% on App,159.0,50.0,0.0,Rainy,Mobile App,114.0,2024-04-01,3.0
+384,C5249,R2388,,,1141.0,30.0,Credit Card,15% New User,104.0,39.0,0.0,Cloudy,Partner App,,,
+385,C2679,R2576,,,1011.0,40.0,Cash on Delivery,50 off Promo,178.0,17.0,0.0,Sunny,Partner App,,,
+386,C4506,R2989,,,1562.0,30.0,Cash on Delivery,15% New User,98.0,10.0,0.0,Humid,Mobile App,,,
+387,C8253,R2688,,,1930.0,50.0,Cash on Delivery,50 off Promo,128.0,21.0,0.0,Rainy,Website,,,
+388,C3744,R2002,,,1831.0,40.0,Cash on Delivery,10%,86.0,14.0,150.0,Humid,Mobile App,,,
+389,C6188,R2428,2024-06-02 04:49:00,2024-06-02 06:17:00,286.0,0.0,Credit Card,No Discount,165.0,33.0,0.0,Sunny,Partner App,88.0,2024-06-02,4.0
+390,C3141,R2141,,,444.0,40.0,Cash on Delivery,10%,73.0,15.0,50.0,Humid,Mobile App,,,
+391,C7617,R2375,2024-10-01 15:57:00,2024-10-01 17:52:00,323.0,20.0,Cash on Delivery,10%,104.0,34.0,0.0,Cloudy,Partner App,115.0,2024-10-01,15.0
+392,C3479,R2669,,,929.0,40.0,Credit Card,No Discount,74.0,10.0,50.0,Sunny,Website,,,
+393,C7484,R2323,2024-06-02 16:55:00,2024-06-02 18:28:00,587.0,30.0,Digital Wallet,10%,184.0,34.0,50.0,Cloudy,Mobile App,93.0,2024-06-02,16.0
+394,C8421,R2145,,,976.0,30.0,Digital Wallet,10%,176.0,10.0,0.0,Rainy,Mobile App,,,
+395,C5452,R2957,2024-03-02 09:03:00,2024-03-02 10:25:00,948.0,50.0,Credit Card,15% New User,142.0,41.0,0.0,Sunny,Website,82.0,2024-03-02,9.0
+396,C6881,R2292,,,1352.0,50.0,Digital Wallet,15% New User,143.0,12.0,0.0,Cloudy,Mobile App,,,
+397,C7665,R2664,2024-09-01 17:31:00,2024-09-01 19:30:00,1513.0,50.0,Credit Card,5% on App,120.0,28.0,0.0,Rainy,Mobile App,119.0,2024-09-01,17.0
+398,C3849,R2431,,,1078.0,0.0,Cash on Delivery,No Discount,171.0,38.0,0.0,Sunny,Partner App,,,
+399,C8390,R2704,,,1712.0,50.0,Cash on Delivery,10%,73.0,11.0,0.0,Cloudy,Mobile App,,,
+400,C7905,R2948,,,1116.0,0.0,Digital Wallet,No Discount,60.0,18.0,50.0,Cloudy,Mobile App,,,
+401,C3489,R2974,2024-04-01 13:43:00,2024-04-01 14:26:00,287.0,50.0,Cash on Delivery,50 off Promo,122.0,26.0,0.0,Sunny,Mobile App,43.0,2024-04-01,13.0
+402,C5611,R2584,,,1981.0,0.0,Digital Wallet,10%,61.0,45.0,0.0,Humid,Mobile App,,,
+403,C3839,R2398,,,369.0,40.0,Digital Wallet,No Discount,84.0,26.0,0.0,Rainy,Partner App,,,
+404,C9527,R2816,,,1730.0,40.0,Cash on Delivery,5% on App,190.0,21.0,0.0,Sunny,Mobile App,,,
+405,C6878,R2888,2024-04-02 07:37:00,2024-04-02 08:32:00,409.0,30.0,Cash on Delivery,5% on App,72.0,29.0,0.0,Humid,Mobile App,55.0,2024-04-02,7.0
+406,C7303,R2343,,,1255.0,0.0,Digital Wallet,10%,132.0,12.0,0.0,Humid,Mobile App,,,
+407,C1851,R2963,2024-04-02 05:16:00,2024-04-02 06:14:00,1674.0,20.0,Cash on Delivery,No Discount,137.0,13.0,150.0,Sunny,Partner App,58.0,2024-04-02,5.0
+408,C2687,R2139,,,1195.0,30.0,Credit Card,5% on App,129.0,26.0,0.0,Rainy,Mobile App,,,
+409,C7833,R2186,2024-04-01 14:12:00,2024-04-01 15:28:00,1916.0,40.0,Cash on Delivery,5% on App,146.0,46.0,0.0,Sunny,Partner App,76.0,2024-04-01,14.0
+410,C3427,R2804,,,944.0,0.0,Unknown,50 off Promo,189.0,24.0,0.0,Humid,Website,,,
+411,C5000,R2060,,,1040.0,50.0,Credit Card,No Discount,83.0,42.0,50.0,Rainy,Website,,,
+412,C6052,R2996,,,1310.0,20.0,Cash on Delivery,No Discount,124.0,25.0,0.0,Rainy,Partner App,,,
+413,C3738,R2938,2024-03-01 05:49:00,2024-03-01 07:11:00,585.0,40.0,Cash on Delivery,15% New User,177.0,20.0,150.0,Sunny,Website,82.0,2024-03-01,5.0
+414,C6732,R2379,,,1314.0,30.0,Unknown,5% on App,190.0,29.0,0.0,Humid,Partner App,,,
+415,C6387,R2709,2024-12-01 18:03:00,2024-12-01 18:37:00,1545.0,0.0,Cash on Delivery,No Discount,80.0,47.0,0.0,Sunny,Mobile App,34.0,2024-12-01,18.0
+416,C9002,R2806,2024-02-02 19:25:00,2024-02-02 20:10:00,219.0,20.0,Cash on Delivery,No Discount,179.0,33.0,0.0,Sunny,Website,45.0,2024-02-02,19.0
+417,C6536,R2439,,,319.0,0.0,Credit Card,10%,152.0,25.0,0.0,Sunny,Mobile App,,,
+418,C4913,R2318,2024-08-01 17:45:00,2024-08-01 18:46:00,152.0,50.0,Digital Wallet,15% New User,64.0,39.0,100.0,Rainy,Mobile App,61.0,2024-08-01,17.0
+419,C2066,R2301,,,1857.0,30.0,Digital Wallet,No Discount,106.0,43.0,0.0,Sunny,Partner App,,,
+420,C8723,R2343,2024-11-01 12:07:00,2024-11-01 12:56:00,1574.0,0.0,Digital Wallet,50 off Promo,124.0,10.0,0.0,Humid,Partner App,49.0,2024-11-01,12.0
+421,C5380,R2010,,,1535.0,40.0,Cash on Delivery,15% New User,83.0,33.0,150.0,Rainy,Website,,,
+422,C5107,R2061,,,1766.0,30.0,Digital Wallet,No Discount,152.0,33.0,0.0,Sunny,Mobile App,,,
+423,C6726,R2844,,,1360.0,40.0,Credit Card,50 off Promo,124.0,18.0,0.0,Sunny,Mobile App,,,
+424,C4373,R2225,2024-07-02 19:08:00,2024-07-02 19:38:00,1040.0,0.0,Digital Wallet,5% on App,78.0,31.0,100.0,Sunny,Mobile App,30.0,2024-07-02,19.0
+425,C9945,R2152,2024-05-01 08:57:00,2024-05-01 10:24:00,837.0,30.0,Credit Card,50 off Promo,65.0,21.0,0.0,Cloudy,Mobile App,87.0,2024-05-01,8.0
+426,C3082,R2710,2024-01-01 02:58:00,2024-01-01 04:50:00,819.0,40.0,Digital Wallet,No Discount,126.0,26.0,0.0,Rainy,Mobile App,112.0,2024-01-01,2.0
+427,C9967,R2563,2024-07-01 04:20:00,2024-07-01 05:33:00,505.0,50.0,Digital Wallet,5% on App,86.0,30.0,50.0,Sunny,Mobile App,73.0,2024-07-01,4.0
+428,C7748,R2771,2024-06-02 15:08:00,2024-06-02 15:43:00,707.0,50.0,Credit Card,No Discount,130.0,37.0,0.0,Rainy,Mobile App,35.0,2024-06-02,15.0
+429,C1417,R2570,,,1120.0,0.0,Digital Wallet,5% on App,198.0,24.0,100.0,Sunny,Website,,,
+430,C9306,R2583,2024-02-01 08:53:00,2024-02-01 10:34:00,521.0,30.0,Digital Wallet,5% on App,173.0,39.0,0.0,Rainy,Mobile App,101.0,2024-02-01,8.0
+431,C9808,R2659,,,1040.0,20.0,Digital Wallet,5% on App,68.0,36.0,100.0,Humid,Partner App,,,
+432,C4974,R2860,,,346.0,30.0,Cash on Delivery,50 off Promo,151.0,31.0,100.0,Rainy,Mobile App,,,
+433,C4267,R2574,,,171.0,50.0,Credit Card,10%,185.0,19.0,50.0,Rainy,Mobile App,,,
+434,C1825,R2309,2024-07-02 20:23:00,2024-07-02 20:57:00,1953.0,40.0,Digital Wallet,10%,128.0,40.0,0.0,Rainy,Mobile App,34.0,2024-07-02,20.0
+435,C8668,R2884,2024-03-01 11:50:00,2024-03-01 13:00:00,284.0,20.0,Credit Card,No Discount,90.0,36.0,0.0,Sunny,Mobile App,70.0,2024-03-01,11.0
+436,C6745,R2242,2024-06-02 05:21:00,2024-06-02 06:30:00,1040.0,0.0,Credit Card,10%,110.0,21.0,0.0,Sunny,Partner App,69.0,2024-06-02,5.0
+437,C1412,R2492,,,1329.0,20.0,Credit Card,10%,75.0,40.0,50.0,Sunny,Mobile App,,,
+438,C8543,R2365,,,1667.0,0.0,Unknown,50 off Promo,120.0,41.0,0.0,Cloudy,Mobile App,,,
+439,C8587,R2329,2024-05-01 12:55:00,2024-05-01 14:09:00,1734.0,20.0,Digital Wallet,5% on App,152.0,41.0,0.0,Rainy,Partner App,74.0,2024-05-01,12.0
+440,C1728,R2106,2024-05-01 12:19:00,2024-05-01 13:59:00,1005.0,0.0,Credit Card,5% on App,119.0,50.0,50.0,Cloudy,Partner App,100.0,2024-05-01,12.0
+441,C8164,R2225,,,486.0,0.0,Cash on Delivery,50 off Promo,156.0,44.0,0.0,Humid,Mobile App,,,
+442,C9867,R2824,,,1891.0,20.0,Credit Card,No Discount,156.0,30.0,0.0,Sunny,Mobile App,,,
+443,C6988,R2217,2024-01-01 05:01:00,2024-01-01 05:57:00,798.0,30.0,Cash on Delivery,50 off Promo,152.0,19.0,0.0,Rainy,Mobile App,56.0,2024-01-01,5.0
+444,C3504,R2936,2024-01-01 10:00:00,2024-01-01 11:47:00,1199.0,0.0,Credit Card,No Discount,68.0,25.0,0.0,Sunny,Mobile App,107.0,2024-01-01,10.0
+445,C3967,R2752,,,1300.0,50.0,Unknown,5% on App,117.0,16.0,0.0,Sunny,Mobile App,,,
+446,C3786,R2505,2024-03-01 16:56:00,2024-03-01 18:09:00,926.0,20.0,Credit Card,15% New User,119.0,13.0,100.0,Rainy,Mobile App,73.0,2024-03-01,16.0
+447,C2122,R2258,2024-01-02 09:16:00,2024-01-02 10:18:00,1922.0,30.0,Digital Wallet,No Discount,162.0,30.0,0.0,Humid,Partner App,62.0,2024-01-02,9.0
+448,C5079,R2887,,,1040.0,40.0,Cash on Delivery,No Discount,106.0,34.0,0.0,Cloudy,Mobile App,,,
+449,C2571,R2773,2024-08-01 02:46:00,2024-08-01 03:59:00,1378.0,0.0,Unknown,50 off Promo,110.0,40.0,0.0,Sunny,Mobile App,73.0,2024-08-01,2.0
+450,C6073,R2516,,,1960.0,0.0,Credit Card,10%,128.0,20.0,0.0,Cloudy,Mobile App,,,
+451,C6104,R2772,2024-09-01 09:45:00,2024-09-01 10:50:00,1825.0,40.0,Digital Wallet,5% on App,79.0,30.0,0.0,Sunny,Website,65.0,2024-09-01,9.0
+452,C3143,R2053,,,407.0,50.0,Digital Wallet,15% New User,176.0,45.0,100.0,Humid,Mobile App,,,
+453,C7806,R2046,,,1468.0,40.0,Cash on Delivery,No Discount,164.0,26.0,150.0,Rainy,Partner App,,,
+454,C8357,R2726,2024-09-01 18:29:00,2024-09-01 20:05:00,1250.0,20.0,Digital Wallet,15% New User,55.0,20.0,0.0,Sunny,Partner App,96.0,2024-09-01,18.0
+455,C4440,R2688,2024-04-02 12:27:00,2024-04-02 13:35:00,386.0,40.0,Cash on Delivery,10%,67.0,39.0,0.0,Sunny,Mobile App,68.0,2024-04-02,12.0
+456,C4766,R2520,2024-08-01 17:28:00,2024-08-01 18:21:00,865.0,0.0,Cash on Delivery,10%,59.0,44.0,0.0,Sunny,Mobile App,53.0,2024-08-01,17.0
+457,C6644,R2098,2024-03-02 07:28:00,2024-03-02 09:23:00,824.0,40.0,Cash on Delivery,No Discount,141.0,50.0,100.0,Humid,Mobile App,115.0,2024-03-02,7.0
+458,C3914,R2019,2024-04-01 07:48:00,2024-04-01 09:27:00,861.0,30.0,Digital Wallet,5% on App,188.0,47.0,0.0,Cloudy,Mobile App,99.0,2024-04-01,7.0
+459,C5968,R2889,2024-02-01 00:17:00,2024-02-01 02:14:00,1719.0,20.0,Cash on Delivery,10%,126.0,31.0,0.0,Rainy,Partner App,117.0,2024-02-01,0.0
+460,C6917,R2752,2024-06-02 19:25:00,2024-06-02 21:21:00,1610.0,40.0,Cash on Delivery,15% New User,150.0,36.0,150.0,Cloudy,Mobile App,116.0,2024-06-02,19.0
+461,C9787,R2572,,,482.0,0.0,Credit Card,No Discount,133.0,46.0,100.0,Cloudy,Website,,,
+462,C1728,R2890,2024-03-01 05:15:00,2024-03-01 06:22:00,1529.0,20.0,Cash on Delivery,15% New User,101.0,44.0,100.0,Sunny,Mobile App,67.0,2024-03-01,5.0
+463,C2365,R2489,,,487.0,0.0,Cash on Delivery,15% New User,128.0,13.0,50.0,Humid,Mobile App,,,
+464,C5492,R2418,2024-05-02 17:43:00,2024-05-02 19:32:00,624.0,50.0,Credit Card,50 off Promo,194.0,25.0,0.0,Sunny,Mobile App,109.0,2024-05-02,17.0
+465,C1698,R2689,,,1680.0,30.0,Credit Card,10%,159.0,25.0,150.0,Cloudy,Mobile App,,,
+466,C8186,R2849,2024-02-02 11:06:00,2024-02-02 12:07:00,738.0,50.0,Digital Wallet,5% on App,142.0,30.0,0.0,Rainy,Mobile App,61.0,2024-02-02,11.0
+467,C1395,R2061,2024-04-01 09:38:00,2024-04-01 10:52:00,1037.0,30.0,Cash on Delivery,5% on App,102.0,35.0,0.0,Cloudy,Mobile App,74.0,2024-04-01,9.0
+468,C8400,R2144,,,1749.0,40.0,Digital Wallet,50 off Promo,194.0,45.0,0.0,Humid,Mobile App,,,
+469,C9082,R2215,,,375.0,30.0,Digital Wallet,5% on App,135.0,28.0,0.0,Sunny,Website,,,
+470,C5171,R2002,2024-01-02 15:17:00,2024-01-02 17:14:00,599.0,40.0,Credit Card,15% New User,51.0,26.0,50.0,Cloudy,Mobile App,117.0,2024-01-02,15.0
+471,C5360,R2159,,,816.0,30.0,Digital Wallet,50 off Promo,135.0,35.0,100.0,Cloudy,Partner App,,,
+472,C3502,R2738,2024-03-02 10:51:00,2024-03-02 12:11:00,436.0,30.0,Cash on Delivery,No Discount,182.0,31.0,0.0,Cloudy,Mobile App,80.0,2024-03-02,10.0
+473,C1717,R2997,,,1031.0,30.0,Credit Card,10%,53.0,37.0,0.0,Sunny,Mobile App,,,
+474,C3782,R2780,,,580.0,0.0,Cash on Delivery,10%,55.0,10.0,100.0,Sunny,Mobile App,,,
+475,C5946,R2119,,,1010.0,20.0,Cash on Delivery,10%,198.0,45.0,0.0,Sunny,Mobile App,,,
+476,C6486,R2892,,,1396.0,40.0,Credit Card,15% New User,167.0,46.0,0.0,Sunny,Mobile App,,,
+477,C9335,R2088,2024-02-01 04:56:00,2024-02-01 06:27:00,1040.0,40.0,Cash on Delivery,No Discount,138.0,11.0,100.0,Cloudy,Mobile App,91.0,2024-02-01,4.0
+478,C5980,R2328,,,1451.0,50.0,Credit Card,50 off Promo,63.0,26.0,0.0,Cloudy,Partner App,,,
+479,C8266,R2579,2024-06-01 15:28:00,2024-06-01 17:01:00,1854.0,30.0,Unknown,50 off Promo,128.0,49.0,150.0,Cloudy,Mobile App,93.0,2024-06-01,15.0
+480,C5491,R2909,2024-11-01 16:26:00,2024-11-01 18:12:00,208.0,30.0,Credit Card,10%,130.0,47.0,100.0,Cloudy,Mobile App,106.0,2024-11-01,16.0
+481,C8192,R2356,2024-04-02 05:41:00,2024-04-02 06:40:00,1402.0,30.0,Digital Wallet,No Discount,128.0,30.0,0.0,Cloudy,Mobile App,59.0,2024-04-02,5.0
+482,C6588,R2609,2024-04-02 02:51:00,2024-04-02 04:09:00,1809.0,40.0,Cash on Delivery,No Discount,95.0,18.0,0.0,Sunny,Mobile App,78.0,2024-04-02,2.0
+483,C8651,R2266,,,427.0,50.0,Credit Card,No Discount,193.0,22.0,0.0,Cloudy,Mobile App,,,
+484,C4636,R2616,2024-06-02 11:27:00,2024-06-02 12:09:00,1899.0,0.0,Unknown,5% on App,65.0,20.0,0.0,Sunny,Mobile App,42.0,2024-06-02,11.0
+485,C2167,R2951,,,414.0,20.0,Cash on Delivery,5% on App,169.0,25.0,0.0,Sunny,Mobile App,,,
+486,C2062,R2322,2024-09-01 00:30:00,2024-09-01 01:24:00,1597.0,0.0,Cash on Delivery,10%,133.0,25.0,0.0,Cloudy,Mobile App,54.0,2024-09-01,0.0
+487,C3156,R2634,2024-12-01 11:24:00,2024-12-01 12:59:00,1234.0,40.0,Credit Card,No Discount,57.0,11.0,50.0,Cloudy,Partner App,95.0,2024-12-01,11.0
+488,C8860,R2987,2024-02-01 16:29:00,2024-02-01 17:16:00,798.0,30.0,Digital Wallet,No Discount,137.0,17.0,0.0,Sunny,Mobile App,47.0,2024-02-01,16.0
+489,C6161,R2540,2024-08-01 09:19:00,2024-08-01 09:53:00,880.0,20.0,Digital Wallet,50 off Promo,180.0,22.0,0.0,Cloudy,Partner App,34.0,2024-08-01,9.0
+490,C6305,R2648,,,1352.0,40.0,Digital Wallet,50 off Promo,68.0,26.0,50.0,Cloudy,Mobile App,,,
+491,C7541,R2194,2024-02-02 06:23:00,2024-02-02 07:34:00,1620.0,40.0,Credit Card,10%,146.0,48.0,0.0,Rainy,Mobile App,71.0,2024-02-02,6.0
+492,C5729,R2920,2024-12-01 05:03:00,2024-12-01 05:50:00,255.0,40.0,Digital Wallet,No Discount,115.0,33.0,0.0,Cloudy,Website,47.0,2024-12-01,5.0
+493,C8330,R2737,2024-01-01 06:30:00,2024-01-01 07:31:00,1596.0,20.0,Credit Card,10%,128.0,12.0,0.0,Rainy,Mobile App,61.0,2024-01-01,6.0
+494,C6334,R2331,,,1824.0,20.0,Cash on Delivery,50 off Promo,135.0,39.0,0.0,Sunny,Website,,,
+495,C9924,R2169,,,1395.0,50.0,Cash on Delivery,50 off Promo,173.0,22.0,150.0,Rainy,Mobile App,,,
+496,C5330,R2520,2024-03-02 05:08:00,2024-03-02 06:14:00,986.0,50.0,Digital Wallet,5% on App,199.0,28.0,0.0,Cloudy,Mobile App,66.0,2024-03-02,5.0
+497,C9010,R2462,2024-04-02 13:07:00,2024-04-02 14:25:00,1125.0,0.0,Credit Card,10%,95.0,16.0,50.0,Cloudy,Partner App,78.0,2024-04-02,13.0
+498,C7801,R2039,,,857.0,20.0,Cash on Delivery,10%,162.0,18.0,0.0,Cloudy,Mobile App,,,
+499,C5846,R2536,,,821.0,20.0,Credit Card,No Discount,140.0,28.0,50.0,Sunny,Mobile App,,,
+500,C7731,R2260,,,1634.0,20.0,Credit Card,No Discount,190.0,49.0,150.0,Cloudy,Mobile App,,,
+501,C8241,R2394,2024-07-01 10:28:00,2024-07-01 11:14:00,1012.0,50.0,Cash on Delivery,5% on App,82.0,31.0,100.0,Rainy,Mobile App,46.0,2024-07-01,10.0
+502,C1953,R2954,2024-12-01 03:49:00,2024-12-01 04:27:00,1409.0,40.0,Credit Card,15% New User,182.0,27.0,50.0,Humid,Partner App,38.0,2024-12-01,3.0
+503,C3539,R2225,2024-04-02 20:48:00,2024-04-02 22:45:00,970.0,30.0,Cash on Delivery,15% New User,126.0,32.0,0.0,Humid,Mobile App,117.0,2024-04-02,20.0
+504,C8056,R2983,,,112.0,50.0,Cash on Delivery,15% New User,170.0,11.0,0.0,Cloudy,Mobile App,,,
+505,C2542,R2123,2024-01-01 02:12:00,2024-01-01 03:59:00,707.0,20.0,Cash on Delivery,10%,177.0,20.0,0.0,Cloudy,Website,107.0,2024-01-01,2.0
+506,C6293,R2974,,,597.0,50.0,Credit Card,No Discount,127.0,40.0,50.0,Rainy,Mobile App,,,
+507,C2191,R2037,,,1856.0,0.0,Cash on Delivery,50 off Promo,116.0,42.0,0.0,Sunny,Website,,,
+508,C7313,R2327,,,337.0,20.0,Credit Card,10%,164.0,23.0,0.0,Rainy,Mobile App,,,
+509,C7938,R2250,2024-07-01 09:27:00,2024-07-01 10:15:00,1217.0,0.0,Cash on Delivery,10%,112.0,25.0,0.0,Cloudy,Mobile App,48.0,2024-07-01,9.0
+510,C3681,R2900,2024-03-01 21:52:00,2024-03-01 23:24:00,1461.0,20.0,Cash on Delivery,10%,162.0,20.0,0.0,Sunny,Website,92.0,2024-03-01,21.0
+511,C2540,R2175,,,880.0,50.0,Digital Wallet,5% on App,143.0,42.0,0.0,Sunny,Mobile App,,,
+512,C7172,R2601,2024-10-01 17:45:00,2024-10-01 19:25:00,1294.0,40.0,Digital Wallet,10%,97.0,16.0,0.0,Rainy,Mobile App,100.0,2024-10-01,17.0
+513,C6541,R2913,2024-11-01 00:10:00,2024-11-01 01:05:00,705.0,30.0,Digital Wallet,No Discount,61.0,30.0,0.0,Sunny,Mobile App,55.0,2024-11-01,0.0
+514,C2365,R2453,,,760.0,0.0,Credit Card,No Discount,194.0,23.0,150.0,Sunny,Website,,,
+515,C9691,R2036,2024-11-01 19:56:00,2024-11-01 21:11:00,1747.0,50.0,Credit Card,50 off Promo,89.0,37.0,0.0,Sunny,Partner App,75.0,2024-11-01,19.0
+516,C9702,R2315,2024-06-01 10:51:00,2024-06-01 12:35:00,1690.0,40.0,Cash on Delivery,5% on App,134.0,30.0,50.0,Sunny,Mobile App,104.0,2024-06-01,10.0
+517,C8494,R2687,,,948.0,50.0,Unknown,No Discount,106.0,28.0,0.0,Sunny,Mobile App,,,
+518,C5312,R2972,2024-01-01 16:49:00,2024-01-01 18:43:00,1040.0,0.0,Cash on Delivery,5% on App,136.0,26.0,150.0,Rainy,Partner App,114.0,2024-01-01,16.0
+519,C2324,R2795,,,1590.0,30.0,Cash on Delivery,5% on App,133.0,35.0,100.0,Sunny,Mobile App,,,
+520,C4141,R2964,2024-02-02 16:37:00,2024-02-02 18:18:00,727.0,30.0,Credit Card,50 off Promo,170.0,15.0,100.0,Rainy,Mobile App,101.0,2024-02-02,16.0
+521,C8419,R2972,2024-05-02 17:23:00,2024-05-02 17:55:00,242.0,20.0,Cash on Delivery,5% on App,123.0,18.0,100.0,Humid,Mobile App,32.0,2024-05-02,17.0
+522,C4486,R2592,,,1324.0,40.0,Cash on Delivery,10%,156.0,30.0,0.0,Sunny,Mobile App,,,
+523,C2810,R2113,,,1303.0,50.0,Unknown,5% on App,173.0,30.0,100.0,Sunny,Partner App,,,
+524,C7588,R2039,,,813.0,40.0,Cash on Delivery,50 off Promo,149.0,21.0,0.0,Cloudy,Website,,,
+525,C3923,R2300,2024-12-01 06:19:00,2024-12-01 07:06:00,1487.0,20.0,Cash on Delivery,50 off Promo,92.0,32.0,0.0,Sunny,Website,47.0,2024-12-01,6.0
+526,C6301,R2223,2024-06-02 01:46:00,2024-06-02 02:50:00,578.0,30.0,Cash on Delivery,50 off Promo,168.0,14.0,0.0,Sunny,Mobile App,64.0,2024-06-02,1.0
+527,C5186,R2317,,,664.0,30.0,Credit Card,No Discount,72.0,45.0,100.0,Humid,Mobile App,,,
+528,C9905,R2348,2024-09-01 02:54:00,2024-09-01 04:39:00,570.0,20.0,Digital Wallet,10%,86.0,45.0,0.0,Humid,Mobile App,105.0,2024-09-01,2.0
+529,C6977,R2114,,,483.0,30.0,Cash on Delivery,No Discount,183.0,12.0,150.0,Rainy,Mobile App,,,
+530,C5268,R2697,2024-04-02 18:17:00,2024-04-02 18:51:00,1815.0,50.0,Cash on Delivery,15% New User,114.0,33.0,0.0,Sunny,Mobile App,34.0,2024-04-02,18.0
+531,C5748,R2322,,,1025.0,20.0,Digital Wallet,10%,183.0,26.0,150.0,Rainy,Mobile App,,,
+532,C5849,R2567,,,516.0,0.0,Unknown,5% on App,71.0,48.0,50.0,Rainy,Mobile App,,,
+533,C4709,R2039,2024-02-02 07:05:00,2024-02-02 08:49:00,1948.0,40.0,Credit Card,50 off Promo,154.0,35.0,150.0,Sunny,Mobile App,104.0,2024-02-02,7.0
+534,C7619,R2865,2024-06-02 22:17:00,2024-06-02 23:45:00,1040.0,30.0,Cash on Delivery,15% New User,137.0,13.0,0.0,Cloudy,Website,88.0,2024-06-02,22.0
+535,C9647,R2039,2024-02-02 04:51:00,2024-02-02 06:07:00,748.0,20.0,Credit Card,10%,174.0,21.0,0.0,Sunny,Mobile App,76.0,2024-02-02,4.0
+536,C4072,R2858,,,1817.0,30.0,Credit Card,No Discount,128.0,10.0,0.0,Sunny,Mobile App,,,
+537,C7530,R2972,,,1040.0,40.0,Unknown,50 off Promo,139.0,30.0,0.0,Cloudy,Website,,,
+538,C1504,R2748,,,1124.0,30.0,Digital Wallet,No Discount,100.0,30.0,150.0,Sunny,Website,,,
+539,C2214,R2288,,,1167.0,20.0,Credit Card,10%,151.0,30.0,0.0,Sunny,Website,,,
+540,C2531,R2261,2024-06-02 17:37:00,2024-06-02 19:08:00,838.0,40.0,Digital Wallet,10%,155.0,27.0,0.0,Rainy,Mobile App,91.0,2024-06-02,17.0
+541,C8576,R2215,,,1966.0,0.0,Cash on Delivery,15% New User,109.0,12.0,0.0,Humid,Website,,,
+542,C1823,R2146,2024-02-01 14:11:00,2024-02-01 14:56:00,1221.0,20.0,Credit Card,5% on App,95.0,41.0,0.0,Cloudy,Mobile App,45.0,2024-02-01,14.0
+543,C1928,R2335,2024-07-02 12:51:00,2024-07-02 14:04:00,1843.0,50.0,Cash on Delivery,No Discount,85.0,19.0,100.0,Rainy,Mobile App,73.0,2024-07-02,12.0
+544,C6029,R2167,2024-11-01 12:41:00,2024-11-01 14:08:00,1388.0,20.0,Digital Wallet,15% New User,60.0,49.0,0.0,Humid,Mobile App,87.0,2024-11-01,12.0
+545,C1133,R2091,2024-01-02 11:16:00,2024-01-02 11:51:00,1923.0,40.0,Cash on Delivery,50 off Promo,61.0,24.0,0.0,Sunny,Mobile App,35.0,2024-01-02,11.0
+546,C3105,R2352,,,1906.0,20.0,Unknown,5% on App,88.0,14.0,0.0,Cloudy,Mobile App,,,
+547,C4627,R2570,,,239.0,0.0,Credit Card,15% New User,188.0,13.0,150.0,Sunny,Mobile App,,,
+548,C7316,R2570,,,1604.0,30.0,Unknown,No Discount,85.0,37.0,150.0,Sunny,Website,,,
+549,C2852,R2815,,,1360.0,50.0,Cash on Delivery,10%,101.0,13.0,0.0,Rainy,Mobile App,,,
+550,C5910,R2680,2024-12-01 02:50:00,2024-12-01 04:23:00,1073.0,30.0,Cash on Delivery,50 off Promo,80.0,24.0,0.0,Cloudy,Mobile App,93.0,2024-12-01,2.0
+551,C5175,R2780,2024-05-01 22:43:00,2024-06-01 00:20:00,1116.0,40.0,Credit Card,No Discount,82.0,26.0,0.0,Cloudy,Mobile App,43297.0,2024-05-01,22.0
+552,C6348,R2362,,,1052.0,40.0,Digital Wallet,5% on App,190.0,12.0,50.0,Sunny,Mobile App,,,
+553,C7190,R2556,,,1003.0,30.0,Digital Wallet,5% on App,195.0,19.0,0.0,Sunny,Mobile App,,,
+554,C2256,R2344,2024-03-02 12:26:00,2024-03-02 13:27:00,171.0,0.0,Cash on Delivery,10%,107.0,32.0,50.0,Humid,Mobile App,61.0,2024-03-02,12.0
+555,C4376,R2692,,,1790.0,0.0,Credit Card,10%,177.0,27.0,0.0,Sunny,Mobile App,,,
+556,C6645,R2169,,,1313.0,20.0,Cash on Delivery,50 off Promo,80.0,10.0,0.0,Sunny,Website,,,
+557,C4486,R2355,2024-04-02 00:49:00,2024-04-02 02:30:00,1391.0,50.0,Digital Wallet,50 off Promo,104.0,44.0,0.0,Sunny,Partner App,101.0,2024-04-02,0.0
+558,C4584,R2190,2024-06-01 01:01:00,2024-06-01 02:48:00,1444.0,50.0,Credit Card,10%,59.0,40.0,0.0,Cloudy,Mobile App,107.0,2024-06-01,1.0
+559,C9053,R2666,,,206.0,50.0,Digital Wallet,10%,179.0,10.0,0.0,Cloudy,Mobile App,,,
+560,C4330,R2421,,,1355.0,20.0,Digital Wallet,5% on App,64.0,12.0,0.0,Cloudy,Partner App,,,
+561,C3703,R2699,2024-07-02 13:19:00,2024-07-02 14:09:00,1165.0,50.0,Credit Card,10%,52.0,12.0,150.0,Sunny,Partner App,50.0,2024-07-02,13.0
+562,C9662,R2006,,,1825.0,30.0,Credit Card,15% New User,92.0,46.0,0.0,Sunny,Mobile App,,,
+563,C9120,R2132,2024-05-02 19:43:00,2024-05-02 21:28:00,982.0,20.0,Cash on Delivery,No Discount,116.0,28.0,0.0,Rainy,Partner App,105.0,2024-05-02,19.0
+564,C8114,R2746,,,238.0,30.0,Cash on Delivery,10%,105.0,38.0,0.0,Cloudy,Partner App,,,
+565,C2353,R2556,2024-06-01 16:00:00,2024-06-01 16:31:00,714.0,20.0,Digital Wallet,50 off Promo,112.0,34.0,100.0,Cloudy,Website,31.0,2024-06-01,16.0
+566,C6063,R2825,2024-04-01 08:14:00,2024-04-01 08:56:00,1806.0,50.0,Credit Card,15% New User,64.0,42.0,0.0,Rainy,Mobile App,42.0,2024-04-01,8.0
+567,C9549,R2760,2024-10-01 10:07:00,2024-10-01 10:40:00,962.0,30.0,Credit Card,50 off Promo,158.0,45.0,0.0,Rainy,Mobile App,33.0,2024-10-01,10.0
+568,C8575,R2030,,,372.0,30.0,Cash on Delivery,15% New User,165.0,38.0,0.0,Sunny,Mobile App,,,
+569,C1667,R2534,2024-07-01 10:17:00,2024-07-01 11:36:00,1604.0,30.0,Digital Wallet,10%,141.0,35.0,0.0,Sunny,Mobile App,79.0,2024-07-01,10.0
+570,C5468,R2425,2024-11-01 17:37:00,2024-11-01 18:54:00,515.0,20.0,Digital Wallet,No Discount,187.0,13.0,0.0,Cloudy,Mobile App,77.0,2024-11-01,17.0
+571,C7819,R2393,,,605.0,40.0,Cash on Delivery,50 off Promo,96.0,23.0,0.0,Sunny,Mobile App,,,
+572,C4719,R2671,2024-07-02 07:01:00,2024-07-02 08:00:00,832.0,50.0,Credit Card,15% New User,106.0,36.0,0.0,Rainy,Mobile App,59.0,2024-07-02,7.0
+573,C3745,R2362,,,1848.0,30.0,Cash on Delivery,5% on App,99.0,42.0,0.0,Cloudy,Mobile App,,,
+574,C8483,R2436,,,1976.0,40.0,Cash on Delivery,10%,128.0,31.0,0.0,Rainy,Website,,,
+575,C1539,R2669,2024-07-01 21:05:00,2024-07-01 21:46:00,523.0,50.0,Cash on Delivery,No Discount,192.0,12.0,0.0,Humid,Mobile App,41.0,2024-07-01,21.0
+576,C5964,R2550,2024-01-01 17:30:00,2024-01-01 18:40:00,1530.0,50.0,Cash on Delivery,10%,195.0,32.0,150.0,Cloudy,Mobile App,70.0,2024-01-01,17.0
+577,C5835,R2926,,,1691.0,30.0,Credit Card,5% on App,131.0,30.0,0.0,Humid,Website,,,
+578,C4775,R2081,2024-01-02 16:40:00,2024-01-02 17:59:00,489.0,30.0,Cash on Delivery,No Discount,165.0,30.0,0.0,Cloudy,Website,79.0,2024-01-02,16.0
+579,C7042,R2355,,,441.0,20.0,Credit Card,5% on App,154.0,32.0,50.0,Humid,Partner App,,,
+580,C8102,R2257,2024-03-01 08:46:00,2024-03-01 10:10:00,1045.0,40.0,Cash on Delivery,10%,137.0,13.0,0.0,Sunny,Partner App,84.0,2024-03-01,8.0
+581,C8312,R2717,2024-06-01 19:33:00,2024-06-01 20:58:00,713.0,40.0,Digital Wallet,15% New User,51.0,30.0,50.0,Cloudy,Partner App,85.0,2024-06-01,19.0
+582,C6320,R2588,,,592.0,30.0,Credit Card,10%,153.0,46.0,150.0,Cloudy,Mobile App,,,
+583,C7132,R2988,,,291.0,50.0,Digital Wallet,10%,133.0,40.0,0.0,Sunny,Mobile App,,,
+584,C8891,R2523,,,598.0,30.0,Cash on Delivery,10%,128.0,30.0,0.0,Sunny,Mobile App,,,
+585,C3779,R2294,,,921.0,50.0,Cash on Delivery,50 off Promo,120.0,35.0,100.0,Humid,Mobile App,,,
+586,C1924,R2961,2024-08-01 15:35:00,2024-08-01 17:05:00,1835.0,50.0,Cash on Delivery,5% on App,143.0,50.0,0.0,Cloudy,Partner App,90.0,2024-08-01,15.0
+587,C2581,R2223,,,1356.0,30.0,Credit Card,No Discount,91.0,44.0,0.0,Sunny,Mobile App,,,
+588,C8714,R2524,,,326.0,0.0,Digital Wallet,5% on App,182.0,47.0,0.0,Sunny,Mobile App,,,
+589,C4324,R2045,,,1494.0,40.0,Credit Card,50 off Promo,188.0,33.0,0.0,Sunny,Mobile App,,,
+590,C6713,R2666,,,238.0,50.0,Credit Card,15% New User,114.0,20.0,0.0,Sunny,Mobile App,,,
+591,C8026,R2112,,,955.0,50.0,Cash on Delivery,10%,83.0,50.0,100.0,Humid,Mobile App,,,
+592,C1255,R2232,,,916.0,0.0,Digital Wallet,15% New User,169.0,38.0,0.0,Cloudy,Mobile App,,,
+593,C5804,R2016,,,1272.0,20.0,Cash on Delivery,50 off Promo,50.0,12.0,0.0,Sunny,Partner App,,,
+594,C2838,R2359,2024-07-02 13:46:00,2024-07-02 14:40:00,1238.0,0.0,Credit Card,5% on App,179.0,10.0,0.0,Cloudy,Mobile App,54.0,2024-07-02,13.0
+595,C1009,R2222,2024-09-01 03:07:00,2024-09-01 03:52:00,1573.0,0.0,Cash on Delivery,10%,197.0,28.0,0.0,Sunny,Website,45.0,2024-09-01,3.0
+596,C3871,R2865,,,1186.0,50.0,Unknown,No Discount,110.0,31.0,0.0,Sunny,Mobile App,,,
+597,C9989,R2699,2024-01-02 20:46:00,2024-01-02 21:58:00,203.0,40.0,Cash on Delivery,No Discount,198.0,23.0,0.0,Rainy,Mobile App,72.0,2024-01-02,20.0
+598,C8409,R2447,,,1974.0,0.0,Digital Wallet,15% New User,137.0,23.0,100.0,Cloudy,Mobile App,,,
+599,C8418,R2855,,,970.0,20.0,Digital Wallet,5% on App,117.0,25.0,0.0,Humid,Website,,,
+600,C6124,R2364,,,767.0,30.0,Cash on Delivery,No Discount,176.0,42.0,0.0,Cloudy,Mobile App,,,
+601,C2015,R2674,2024-12-01 05:47:00,2024-12-01 07:45:00,372.0,0.0,Credit Card,15% New User,189.0,22.0,0.0,Cloudy,Partner App,118.0,2024-12-01,5.0
+602,C3193,R2325,2024-06-01 08:45:00,2024-06-01 09:37:00,1129.0,0.0,Cash on Delivery,50 off Promo,71.0,47.0,0.0,Rainy,Mobile App,52.0,2024-06-01,8.0
+603,C9415,R2466,,,1270.0,20.0,Credit Card,15% New User,197.0,21.0,0.0,Humid,Mobile App,,,
+604,C8449,R2413,,,283.0,40.0,Credit Card,15% New User,131.0,47.0,150.0,Rainy,Website,,,
+605,C5158,R2454,,,1151.0,0.0,Cash on Delivery,15% New User,178.0,48.0,0.0,Humid,Mobile App,,,
+606,C4925,R2585,,,1673.0,30.0,Credit Card,10%,79.0,42.0,0.0,Rainy,Mobile App,,,
+607,C7970,R2232,,,1242.0,40.0,Credit Card,15% New User,175.0,42.0,0.0,Humid,Partner App,,,
+608,C7938,R2223,,,392.0,20.0,Cash on Delivery,15% New User,146.0,38.0,0.0,Sunny,Mobile App,,,
+609,C5784,R2993,,,1494.0,0.0,Cash on Delivery,10%,73.0,30.0,0.0,Rainy,Mobile App,,,
+610,C5000,R2830,2024-01-02 13:06:00,2024-01-02 14:27:00,1367.0,40.0,Cash on Delivery,10%,63.0,15.0,0.0,Cloudy,Mobile App,81.0,2024-01-02,13.0
+611,C2633,R2411,,,1703.0,0.0,Credit Card,50 off Promo,85.0,40.0,100.0,Cloudy,Mobile App,,,
+612,C8266,R2571,,,1849.0,30.0,Digital Wallet,5% on App,73.0,25.0,0.0,Rainy,Website,,,
+613,C9702,R2334,,,1341.0,50.0,Credit Card,No Discount,144.0,40.0,100.0,Humid,Website,,,
+614,C1384,R2221,2024-03-01 14:30:00,2024-03-01 15:07:00,1040.0,30.0,Unknown,No Discount,104.0,34.0,0.0,Humid,Mobile App,37.0,2024-03-01,14.0
+615,C1404,R2036,,,1422.0,0.0,Cash on Delivery,15% New User,73.0,42.0,0.0,Sunny,Website,,,
+616,C9175,R2988,,,1799.0,20.0,Digital Wallet,50 off Promo,75.0,22.0,50.0,Rainy,Mobile App,,,
+617,C3000,R2277,2024-07-01 21:53:00,2024-07-01 23:22:00,157.0,50.0,Cash on Delivery,15% New User,129.0,19.0,0.0,Rainy,Mobile App,89.0,2024-07-01,21.0
+618,C6989,R2195,2024-10-01 10:57:00,2024-10-01 12:23:00,1392.0,30.0,Cash on Delivery,No Discount,114.0,33.0,0.0,Sunny,Mobile App,86.0,2024-10-01,10.0
+619,C2460,R2915,,,407.0,40.0,Digital Wallet,10%,124.0,19.0,100.0,Sunny,Partner App,,,
+620,C8190,R2863,2024-09-01 07:50:00,2024-09-01 08:41:00,1693.0,20.0,Cash on Delivery,5% on App,92.0,50.0,0.0,Sunny,Mobile App,51.0,2024-09-01,7.0
+621,C8140,R2483,,,1411.0,30.0,Digital Wallet,50 off Promo,78.0,40.0,0.0,Rainy,Mobile App,,,
+622,C4636,R2241,,,1076.0,40.0,Cash on Delivery,10%,130.0,22.0,0.0,Cloudy,Mobile App,,,
+623,C5809,R2323,,,1228.0,0.0,Unknown,5% on App,103.0,12.0,0.0,Humid,Website,,,
+624,C5178,R2730,,,1351.0,40.0,Credit Card,50 off Promo,88.0,43.0,0.0,Cloudy,Mobile App,,,
+625,C8245,R2191,,,1370.0,30.0,Cash on Delivery,50 off Promo,91.0,37.0,0.0,Humid,Mobile App,,,
+626,C7600,R2016,,,799.0,30.0,Cash on Delivery,No Discount,78.0,28.0,100.0,Cloudy,Website,,,
+627,C6997,R2523,2024-01-02 13:13:00,2024-01-02 13:47:00,1617.0,0.0,Digital Wallet,10%,180.0,32.0,0.0,Rainy,Mobile App,34.0,2024-01-02,13.0
+628,C3048,R2917,,,182.0,40.0,Credit Card,50 off Promo,187.0,41.0,100.0,Sunny,Mobile App,,,
+629,C5780,R2400,2024-06-01 03:02:00,2024-06-01 03:59:00,1309.0,40.0,Digital Wallet,50 off Promo,191.0,22.0,0.0,Cloudy,Mobile App,57.0,2024-06-01,3.0
+630,C1716,R2905,,,1040.0,0.0,Cash on Delivery,5% on App,91.0,42.0,100.0,Rainy,Mobile App,,,
+631,C8939,R2885,2024-07-02 23:56:00,2024-08-02 01:45:00,1478.0,40.0,Cash on Delivery,No Discount,143.0,43.0,100.0,Humid,Mobile App,43309.0,2024-07-02,23.0
+632,C6565,R2704,2024-04-01 12:30:00,2024-04-01 14:01:00,1873.0,0.0,Digital Wallet,15% New User,81.0,42.0,0.0,Rainy,Partner App,91.0,2024-04-01,12.0
+633,C5544,R2021,2024-03-01 13:09:00,2024-03-01 15:05:00,1995.0,20.0,Cash on Delivery,No Discount,75.0,14.0,0.0,Sunny,Mobile App,116.0,2024-03-01,13.0
+634,C5976,R2473,2024-01-02 09:16:00,2024-01-02 10:09:00,1819.0,30.0,Credit Card,No Discount,164.0,12.0,0.0,Sunny,Mobile App,53.0,2024-01-02,9.0
+635,C4419,R2119,,,895.0,20.0,Digital Wallet,10%,178.0,16.0,0.0,Sunny,Partner App,,,
+636,C8239,R2209,2024-07-01 09:35:00,2024-07-01 10:42:00,996.0,50.0,Credit Card,10%,105.0,33.0,0.0,Sunny,Mobile App,67.0,2024-07-01,9.0
+637,C1249,R2305,,,309.0,50.0,Credit Card,50 off Promo,171.0,31.0,100.0,Rainy,Mobile App,,,
+638,C9865,R2269,,,915.0,50.0,Credit Card,10%,155.0,32.0,0.0,Rainy,Partner App,,,
+639,C1770,R2703,,,1931.0,0.0,Digital Wallet,50 off Promo,179.0,39.0,50.0,Rainy,Mobile App,,,
+640,C5363,R2686,,,708.0,40.0,Cash on Delivery,No Discount,128.0,27.0,100.0,Humid,Website,,,
+641,C2077,R2284,2024-09-01 15:52:00,2024-09-01 16:26:00,546.0,20.0,Credit Card,10%,169.0,30.0,150.0,Rainy,Website,34.0,2024-09-01,15.0
+642,C9427,R2715,,,559.0,20.0,Credit Card,No Discount,101.0,16.0,150.0,Rainy,Mobile App,,,
+643,C9580,R2675,,,1067.0,20.0,Credit Card,No Discount,140.0,42.0,0.0,Sunny,Mobile App,,,
+644,C8901,R2762,,,571.0,20.0,Cash on Delivery,10%,186.0,14.0,150.0,Sunny,Mobile App,,,
+645,C5858,R2226,2024-02-02 10:15:00,2024-02-02 10:59:00,1843.0,50.0,Cash on Delivery,No Discount,71.0,37.0,0.0,Cloudy,Mobile App,44.0,2024-02-02,10.0
+646,C7544,R2947,2024-05-02 17:51:00,2024-05-02 19:33:00,469.0,20.0,Digital Wallet,10%,83.0,17.0,0.0,Humid,Mobile App,102.0,2024-05-02,17.0
+647,C5719,R2380,,,999.0,40.0,Cash on Delivery,10%,159.0,24.0,0.0,Sunny,Mobile App,,,
+648,C3814,R2459,,,1615.0,50.0,Digital Wallet,No Discount,98.0,13.0,0.0,Cloudy,Website,,,
+649,C4374,R2006,,2024-01-02 01:50:00,1022.0,20.0,Digital Wallet,No Discount,178.0,43.0,0.0,Rainy,Partner App,,,
+650,C2252,R2028,2024-07-02 12:40:00,2024-07-02 14:34:00,236.0,0.0,Digital Wallet,No Discount,122.0,14.0,50.0,Sunny,Website,114.0,2024-07-02,12.0
+651,C7996,R2906,2024-12-01 04:06:00,2024-12-01 04:44:00,466.0,30.0,Digital Wallet,5% on App,133.0,42.0,0.0,Cloudy,Mobile App,38.0,2024-12-01,4.0
+652,C5673,R2032,2024-07-01 09:59:00,2024-07-01 11:06:00,1011.0,30.0,Digital Wallet,10%,102.0,14.0,150.0,Humid,Mobile App,67.0,2024-07-01,9.0
+653,C5530,R2645,,,283.0,30.0,Credit Card,No Discount,149.0,47.0,0.0,Rainy,Mobile App,,,
+654,C7881,R2878,,,1711.0,50.0,Cash on Delivery,50 off Promo,173.0,43.0,0.0,Sunny,Mobile App,,,
+655,C7949,R2078,2024-02-02 16:09:00,2024-02-02 17:27:00,1410.0,20.0,Credit Card,10%,94.0,35.0,0.0,Humid,Partner App,78.0,2024-02-02,16.0
+656,C7241,R2927,2024-06-01 15:25:00,2024-06-01 17:02:00,571.0,50.0,Digital Wallet,10%,186.0,10.0,0.0,Sunny,Mobile App,97.0,2024-06-01,15.0
+657,C9017,R2946,,,1498.0,40.0,Cash on Delivery,5% on App,154.0,13.0,0.0,Humid,Mobile App,,,
+658,C7941,R2458,,,753.0,0.0,Credit Card,15% New User,199.0,48.0,0.0,Sunny,Website,,,
+659,C8002,R2569,,,848.0,0.0,Credit Card,15% New User,195.0,35.0,0.0,Cloudy,Mobile App,,,
+660,C2331,R2982,,,636.0,30.0,Digital Wallet,10%,155.0,42.0,0.0,Sunny,Mobile App,,,
+661,C5261,R2537,,,1634.0,30.0,Unknown,No Discount,92.0,42.0,0.0,Sunny,Mobile App,,,
+662,C8648,R2481,2024-11-01 02:59:00,2024-11-01 04:01:00,901.0,30.0,Credit Card,50 off Promo,183.0,17.0,0.0,Humid,Mobile App,62.0,2024-11-01,2.0
+663,C6115,R2429,2024-05-02 09:51:00,2024-05-02 11:46:00,1702.0,20.0,Credit Card,50 off Promo,97.0,29.0,0.0,Sunny,Website,115.0,2024-05-02,9.0
+664,C5637,R2737,2024-02-01 15:13:00,2024-02-01 16:59:00,1373.0,40.0,Credit Card,No Discount,175.0,25.0,0.0,Sunny,Mobile App,106.0,2024-02-01,15.0
+665,C5854,R2284,2024-01-02 16:08:00,2024-01-02 16:44:00,1019.0,40.0,Credit Card,10%,56.0,30.0,0.0,Sunny,Partner App,36.0,2024-01-02,16.0
+666,C4177,R2515,,,609.0,40.0,Digital Wallet,50 off Promo,65.0,35.0,0.0,Rainy,Partner App,,,
+667,C8730,R2976,2024-05-01 15:58:00,2024-05-01 16:55:00,729.0,40.0,Digital Wallet,15% New User,178.0,32.0,0.0,Rainy,Website,57.0,2024-05-01,15.0
+668,C3180,R2098,2024-03-01 07:52:00,2024-03-01 09:06:00,1101.0,30.0,Credit Card,No Discount,164.0,27.0,0.0,Humid,Mobile App,74.0,2024-03-01,7.0
+669,C5892,R2396,2024-12-01 21:41:00,2024-12-01 23:23:00,1196.0,0.0,Digital Wallet,5% on App,86.0,40.0,0.0,Sunny,Mobile App,102.0,2024-12-01,21.0
+670,C8043,R2488,2024-12-01 19:41:00,2024-12-01 21:39:00,1405.0,30.0,Digital Wallet,10%,174.0,21.0,0.0,Cloudy,Partner App,118.0,2024-12-01,19.0
+671,C1137,R2038,2024-01-02 19:01:00,2024-01-02 20:50:00,1040.0,40.0,Cash on Delivery,No Discount,130.0,10.0,0.0,Sunny,Mobile App,109.0,2024-01-02,19.0
+672,C7327,R2270,2024-01-02 01:57:00,2024-01-02 03:40:00,1483.0,30.0,Credit Card,50 off Promo,111.0,18.0,0.0,Cloudy,Mobile App,103.0,2024-01-02,1.0
+673,C4472,R2886,,,1133.0,40.0,Digital Wallet,10%,121.0,12.0,0.0,Humid,Website,,,
+674,C6449,R2796,,,1040.0,50.0,Digital Wallet,15% New User,174.0,35.0,0.0,Rainy,Mobile App,,,
+675,C3832,R2156,2024-02-01 01:43:00,2024-02-01 02:24:00,1958.0,0.0,Credit Card,10%,115.0,30.0,100.0,Cloudy,Website,41.0,2024-02-01,1.0
+676,C4579,R2074,2024-06-02 18:08:00,2024-06-02 19:55:00,251.0,50.0,Cash on Delivery,10%,79.0,25.0,0.0,Sunny,Partner App,107.0,2024-06-02,18.0
+677,C6971,R2883,2024-08-01 06:44:00,2024-08-01 08:04:00,1128.0,20.0,Unknown,15% New User,69.0,30.0,0.0,Humid,Website,80.0,2024-08-01,6.0
+678,C5164,R2799,,,1318.0,30.0,Cash on Delivery,15% New User,131.0,23.0,0.0,Cloudy,Mobile App,,,
+679,C8941,R2129,2024-04-02 20:04:00,2024-04-02 21:23:00,1406.0,20.0,Credit Card,No Discount,156.0,12.0,0.0,Sunny,Partner App,79.0,2024-04-02,20.0
+680,C6569,R2686,,,563.0,30.0,Credit Card,15% New User,181.0,43.0,0.0,Sunny,Mobile App,,,
+681,C5300,R2973,,,1236.0,50.0,Credit Card,No Discount,86.0,42.0,0.0,Sunny,Website,,,
+682,C7269,R2083,,,370.0,40.0,Credit Card,15% New User,181.0,33.0,0.0,Sunny,Website,,,
+683,C4818,R2021,,,1040.0,40.0,Cash on Delivery,15% New User,126.0,18.0,0.0,Sunny,Website,,,
+684,C2906,R2458,,,1040.0,30.0,Cash on Delivery,10%,138.0,22.0,0.0,Cloudy,Mobile App,,,
+685,C7254,R2538,2024-07-01 23:31:00,2024-08-01 01:04:00,204.0,40.0,Digital Wallet,No Discount,195.0,11.0,0.0,Cloudy,Mobile App,43293.0,2024-07-01,23.0
+686,C1760,R2706,2024-01-01 10:54:00,2024-01-01 11:27:00,1816.0,50.0,Credit Card,5% on App,137.0,16.0,0.0,Sunny,Mobile App,33.0,2024-01-01,10.0
+687,C8830,R2848,2024-05-01 07:18:00,2024-05-01 09:14:00,1679.0,40.0,Cash on Delivery,5% on App,82.0,30.0,0.0,Cloudy,Mobile App,116.0,2024-05-01,7.0
+688,C8350,R2381,,,1405.0,50.0,Cash on Delivery,50 off Promo,107.0,28.0,150.0,Humid,Mobile App,,,
+689,C7238,R2747,,,1810.0,20.0,Cash on Delivery,15% New User,77.0,34.0,100.0,Rainy,Mobile App,,,
+690,C7090,R2439,,,261.0,50.0,Credit Card,15% New User,84.0,31.0,0.0,Cloudy,Mobile App,,,
+691,C7031,R2603,2024-03-02 05:30:00,2024-03-02 07:15:00,450.0,0.0,Digital Wallet,No Discount,174.0,20.0,100.0,Sunny,Website,105.0,2024-03-02,5.0
+692,C8687,R2988,,,533.0,0.0,Cash on Delivery,5% on App,187.0,42.0,0.0,Humid,Partner App,,,
+693,C9472,R2020,2024-01-02 19:42:00,2024-01-02 21:36:00,951.0,0.0,Credit Card,50 off Promo,114.0,41.0,0.0,Sunny,Mobile App,114.0,2024-01-02,19.0
+694,C2887,R2302,,,239.0,30.0,Cash on Delivery,No Discount,91.0,30.0,0.0,Sunny,Website,,,
+695,C4266,R2975,2024-06-01 03:42:00,2024-06-01 04:51:00,1594.0,30.0,Cash on Delivery,15% New User,134.0,48.0,50.0,Humid,Mobile App,69.0,2024-06-01,3.0
+696,C1666,R2868,,,1255.0,30.0,Digital Wallet,5% on App,186.0,29.0,0.0,Cloudy,Mobile App,,,
+697,C5188,R2954,,,186.0,50.0,Cash on Delivery,50 off Promo,160.0,30.0,0.0,Rainy,Mobile App,,,
+698,C1671,R2083,2024-02-02 21:53:00,2024-02-02 23:20:00,1811.0,30.0,Cash on Delivery,10%,64.0,46.0,0.0,Cloudy,Website,87.0,2024-02-02,21.0
+699,C7777,R2773,,,282.0,20.0,Unknown,5% on App,118.0,18.0,100.0,Rainy,Partner App,,,
+700,C8570,R2658,,,467.0,0.0,Credit Card,50 off Promo,154.0,34.0,150.0,Sunny,Website,,,
+701,C8956,R2952,2024-07-02 12:56:00,2024-07-02 14:41:00,228.0,50.0,Digital Wallet,No Discount,128.0,34.0,0.0,Sunny,Partner App,105.0,2024-07-02,12.0
+702,C6124,R2452,2024-11-01 22:08:00,2024-11-01 23:38:00,1369.0,0.0,Credit Card,10%,113.0,42.0,100.0,Sunny,Partner App,90.0,2024-11-01,22.0
+703,C6585,R2386,,,1724.0,30.0,Credit Card,50 off Promo,128.0,11.0,50.0,Sunny,Mobile App,,,
+704,C5777,R2506,2024-02-01 10:14:00,2024-02-01 11:17:00,1701.0,50.0,Unknown,50 off Promo,120.0,28.0,0.0,Humid,Mobile App,63.0,2024-02-01,10.0
+705,C4900,R2256,2024-05-02 14:30:00,2024-05-02 16:09:00,769.0,40.0,Cash on Delivery,15% New User,105.0,29.0,100.0,Sunny,Mobile App,99.0,2024-05-02,14.0
+706,C7677,R2569,,,1501.0,20.0,Digital Wallet,5% on App,200.0,50.0,0.0,Cloudy,Partner App,,,
+707,C7981,R2891,2024-05-02 13:26:00,2024-05-02 14:15:00,248.0,30.0,Credit Card,15% New User,74.0,30.0,0.0,Rainy,Mobile App,49.0,2024-05-02,13.0
+708,C7376,R2933,2024-12-01 14:39:00,2024-12-01 16:21:00,1084.0,30.0,Digital Wallet,10%,154.0,15.0,0.0,Rainy,Mobile App,102.0,2024-12-01,14.0
+709,C1523,R2526,2024-04-02 23:03:00,2024-05-02 00:31:00,951.0,20.0,Cash on Delivery,50 off Promo,183.0,26.0,50.0,Cloudy,Partner App,41848.0,2024-04-02,23.0
+710,C3393,R2161,,,1556.0,30.0,Digital Wallet,15% New User,168.0,34.0,0.0,Cloudy,Mobile App,,,
+711,C3593,R2956,2024-03-02 13:45:00,2024-03-02 15:41:00,727.0,40.0,Credit Card,5% on App,128.0,47.0,0.0,Humid,Website,116.0,2024-03-02,13.0
+712,C8240,R2162,,,1849.0,30.0,Credit Card,10%,109.0,13.0,0.0,Rainy,Mobile App,,,
+713,C7937,R2831,2024-03-02 00:06:00,2024-03-02 01:53:00,1592.0,30.0,Digital Wallet,No Discount,174.0,39.0,50.0,Rainy,Partner App,107.0,2024-03-02,0.0
+714,C7190,R2792,,,545.0,0.0,Cash on Delivery,15% New User,98.0,29.0,0.0,Humid,Partner App,,,
+715,C6240,R2791,,,1604.0,50.0,Digital Wallet,10%,100.0,12.0,0.0,Rainy,Mobile App,,,
+716,C7493,R2523,2024-02-01 07:23:00,2024-02-01 09:15:00,983.0,50.0,Unknown,No Discount,119.0,32.0,0.0,Sunny,Website,112.0,2024-02-01,7.0
+717,C3878,R2785,,,393.0,0.0,Cash on Delivery,15% New User,86.0,27.0,0.0,Cloudy,Mobile App,,,
+718,C5143,R2270,,,1888.0,50.0,Digital Wallet,No Discount,80.0,35.0,0.0,Sunny,Mobile App,,,
+719,C4644,R2491,,,1266.0,20.0,Cash on Delivery,10%,111.0,45.0,0.0,Rainy,Mobile App,,,
+720,C5432,R2207,2024-12-01 08:44:00,2024-12-01 10:23:00,349.0,50.0,Credit Card,No Discount,142.0,17.0,0.0,Humid,Website,99.0,2024-12-01,8.0
+721,C2276,R2538,,,977.0,30.0,Digital Wallet,10%,63.0,26.0,100.0,Cloudy,Mobile App,,,
+722,C6811,R2583,2024-09-01 06:07:00,2024-09-01 06:42:00,1047.0,0.0,Cash on Delivery,50 off Promo,128.0,40.0,100.0,Cloudy,Mobile App,35.0,2024-09-01,6.0
+723,C1302,R2059,,,1074.0,40.0,Credit Card,15% New User,57.0,46.0,0.0,Sunny,Website,,,
+724,C1638,R2429,,,1425.0,50.0,Digital Wallet,10%,85.0,42.0,100.0,Humid,Mobile App,,,
+725,C1055,R2984,,,1148.0,50.0,Credit Card,No Discount,97.0,36.0,0.0,Sunny,Mobile App,,,
+726,C9717,R2656,2024-01-01 07:26:00,2024-01-01 08:14:00,888.0,40.0,Credit Card,No Discount,134.0,13.0,0.0,Sunny,Mobile App,48.0,2024-01-01,7.0
+727,C9150,R2604,,,1083.0,30.0,Credit Card,50 off Promo,77.0,31.0,0.0,Sunny,Mobile App,,,
+728,C3125,R2308,2024-05-01 19:23:00,2024-05-01 21:19:00,988.0,40.0,Unknown,No Discount,100.0,35.0,0.0,Sunny,Partner App,116.0,2024-05-01,19.0
+729,C1364,R2519,2024-01-01 19:28:00,2024-01-01 21:05:00,989.0,0.0,Digital Wallet,10%,153.0,41.0,0.0,Cloudy,Mobile App,97.0,2024-01-01,19.0
+730,C7809,R2590,,,169.0,20.0,Digital Wallet,10%,150.0,33.0,0.0,Cloudy,Mobile App,,,
+731,C5621,R2026,,,724.0,0.0,Cash on Delivery,No Discount,78.0,44.0,100.0,Sunny,Partner App,,,
+732,C6126,R2685,2024-01-02 13:27:00,2024-01-02 14:38:00,974.0,20.0,Digital Wallet,50 off Promo,176.0,46.0,0.0,Sunny,Mobile App,71.0,2024-01-02,13.0
+733,C6122,R2561,,,1235.0,20.0,Credit Card,No Discount,131.0,41.0,0.0,Sunny,Website,,,
+734,C2646,R2198,2024-04-02 10:48:00,2024-04-02 12:25:00,1487.0,0.0,Digital Wallet,No Discount,59.0,16.0,0.0,Sunny,Mobile App,97.0,2024-04-02,10.0
+735,C1918,R2386,,,1426.0,30.0,Cash on Delivery,50 off Promo,155.0,42.0,0.0,Sunny,Partner App,,,
+736,C3797,R2348,,,570.0,0.0,Credit Card,No Discount,50.0,40.0,0.0,Rainy,Website,,,
+737,C7506,R2959,,,190.0,50.0,Cash on Delivery,10%,88.0,21.0,50.0,Sunny,Partner App,,,
+738,C6870,R2939,,,629.0,50.0,Credit Card,15% New User,70.0,20.0,0.0,Sunny,Mobile App,,,
+739,C2531,R2692,2024-10-01 23:50:00,2024-11-01 01:09:00,760.0,30.0,Credit Card,5% on App,114.0,33.0,100.0,Sunny,Mobile App,43279.0,2024-10-01,23.0
+740,C9172,R2535,2024-11-01 04:25:00,2024-11-01 05:46:00,838.0,20.0,Digital Wallet,5% on App,64.0,17.0,50.0,Cloudy,Website,81.0,2024-11-01,4.0
+741,C4345,R2827,2024-11-01 05:57:00,2024-11-01 06:52:00,825.0,30.0,Credit Card,No Discount,181.0,41.0,0.0,Sunny,Mobile App,55.0,2024-11-01,5.0
+742,C8673,R2377,2024-01-01 23:21:00,2024-02-01 00:16:00,971.0,50.0,Cash on Delivery,50 off Promo,110.0,47.0,0.0,Sunny,Mobile App,43255.0,2024-01-01,23.0
+743,C7949,R2898,,,1786.0,30.0,Digital Wallet,No Discount,197.0,31.0,0.0,Humid,Mobile App,,,
+744,C7882,R2915,2024-12-01 07:53:00,2024-12-01 08:31:00,291.0,0.0,Cash on Delivery,15% New User,187.0,43.0,0.0,Sunny,Partner App,38.0,2024-12-01,7.0
+745,C2906,R2557,2024-07-02 07:25:00,2024-07-02 08:55:00,1675.0,30.0,Credit Card,10%,136.0,28.0,0.0,Cloudy,Website,90.0,2024-07-02,7.0
+746,C4086,R2526,,,1365.0,20.0,Cash on Delivery,5% on App,154.0,29.0,0.0,Cloudy,Mobile App,,,
+747,C9152,R2152,,,237.0,0.0,Cash on Delivery,No Discount,83.0,23.0,0.0,Sunny,Website,,,
+748,C6750,R2733,,,444.0,40.0,Credit Card,5% on App,173.0,42.0,0.0,Cloudy,Mobile App,,,
+749,C9905,R2205,2024-03-01 01:57:00,2024-03-01 03:47:00,1303.0,50.0,Digital Wallet,5% on App,159.0,19.0,0.0,Rainy,Mobile App,110.0,2024-03-01,1.0
+750,C2062,R2454,,,1108.0,50.0,Cash on Delivery,10%,82.0,25.0,0.0,Rainy,Mobile App,,,
+751,C2976,R2272,,,1835.0,30.0,Credit Card,50 off Promo,147.0,13.0,100.0,Sunny,Mobile App,,,
+752,C2296,R2893,2024-04-01 13:01:00,2024-04-01 13:42:00,602.0,0.0,Digital Wallet,No Discount,110.0,36.0,150.0,Sunny,Mobile App,41.0,2024-04-01,13.0
+753,C7229,R2235,,,302.0,30.0,Digital Wallet,50 off Promo,59.0,37.0,0.0,Sunny,Partner App,,,
+754,C8641,R2851,,,672.0,0.0,Digital Wallet,15% New User,133.0,25.0,100.0,Cloudy,Website,,,
+755,C1125,R2739,2024-08-01 21:50:00,2024-08-01 22:49:00,291.0,50.0,Cash on Delivery,50 off Promo,128.0,42.0,100.0,Rainy,Mobile App,59.0,2024-08-01,21.0
+756,C5632,R2520,,,104.0,0.0,Cash on Delivery,15% New User,126.0,30.0,0.0,Sunny,Mobile App,,,
+757,C7288,R2677,,,1360.0,40.0,Cash on Delivery,No Discount,50.0,30.0,0.0,Sunny,Mobile App,,,
+758,C4596,R2943,2024-11-01 00:36:00,2024-11-01 01:27:00,1816.0,30.0,Digital Wallet,No Discount,182.0,31.0,100.0,Humid,Partner App,51.0,2024-11-01,0.0
+759,C7168,R2955,2024-08-01 05:01:00,2024-08-01 05:48:00,410.0,20.0,Cash on Delivery,10%,129.0,18.0,0.0,Sunny,Partner App,47.0,2024-08-01,5.0
+760,C8561,R2830,2024-10-01 17:52:00,2024-10-01 19:27:00,648.0,0.0,Credit Card,No Discount,64.0,18.0,0.0,Cloudy,Partner App,95.0,2024-10-01,17.0
+761,C9258,R2725,2024-04-01 23:45:00,2024-05-01 01:02:00,155.0,20.0,Cash on Delivery,50 off Promo,77.0,18.0,0.0,Rainy,Mobile App,41837.0,2024-04-01,23.0
+762,C1232,R2500,2024-08-01 07:42:00,2024-08-01 08:55:00,542.0,50.0,Cash on Delivery,15% New User,72.0,36.0,50.0,Sunny,Mobile App,73.0,2024-08-01,7.0
+763,C7371,R2116,2024-03-02 08:28:00,2024-03-02 09:06:00,1360.0,30.0,Digital Wallet,5% on App,158.0,26.0,150.0,Sunny,Mobile App,38.0,2024-03-02,8.0
+764,C5206,R2385,2024-05-02 23:38:00,2024-06-02 01:14:00,969.0,30.0,Cash on Delivery,5% on App,156.0,17.0,100.0,Sunny,Mobile App,43296.0,2024-05-02,23.0
+765,C8943,R2343,2024-06-01 05:19:00,2024-06-01 06:42:00,1984.0,0.0,Credit Card,15% New User,194.0,25.0,150.0,Humid,Mobile App,83.0,2024-06-01,5.0
+766,C7891,R2583,,,1320.0,30.0,Digital Wallet,No Discount,128.0,27.0,0.0,Sunny,Mobile App,,,
+767,C7738,R2394,,,684.0,0.0,Credit Card,No Discount,147.0,42.0,0.0,Sunny,Partner App,,,
+768,C3472,R2063,,,1694.0,0.0,Digital Wallet,No Discount,190.0,10.0,50.0,Sunny,Mobile App,,,
+769,C3739,R2716,2024-11-01 04:33:00,2024-11-01 05:36:00,851.0,20.0,Digital Wallet,15% New User,191.0,21.0,0.0,Sunny,Mobile App,63.0,2024-11-01,4.0
+770,C6401,R2720,,,1637.0,30.0,Cash on Delivery,15% New User,188.0,15.0,0.0,Cloudy,Website,,,
+771,C2761,R2071,2024-07-02 09:33:00,2024-07-02 10:12:00,1572.0,0.0,Credit Card,10%,77.0,50.0,50.0,Sunny,Mobile App,39.0,2024-07-02,9.0
+772,C1876,R2788,,,459.0,20.0,Digital Wallet,50 off Promo,91.0,14.0,0.0,Cloudy,Website,,,
+773,C4812,R2273,2024-06-02 04:11:00,2024-06-02 05:35:00,1040.0,40.0,Cash on Delivery,50 off Promo,148.0,25.0,0.0,Cloudy,Mobile App,84.0,2024-06-02,4.0
+774,C2460,R2989,,,918.0,20.0,Digital Wallet,10%,110.0,27.0,0.0,Rainy,Partner App,,,
+775,C2733,R2319,2024-04-01 16:17:00,2024-04-01 18:04:00,129.0,20.0,Digital Wallet,50 off Promo,172.0,27.0,0.0,Sunny,Mobile App,107.0,2024-04-01,16.0
+776,C2605,R2337,,,1902.0,0.0,Digital Wallet,5% on App,113.0,10.0,0.0,Humid,Mobile App,,,
+777,C6622,R2365,,,207.0,50.0,Digital Wallet,No Discount,80.0,28.0,0.0,Cloudy,Website,,,
+778,C7767,R2494,,,943.0,50.0,Digital Wallet,50 off Promo,130.0,17.0,0.0,Sunny,Mobile App,,,
+779,C7986,R2606,2024-06-01 14:40:00,2024-06-01 15:27:00,1725.0,50.0,Digital Wallet,50 off Promo,59.0,12.0,0.0,Rainy,Mobile App,47.0,2024-06-01,14.0
+780,C4517,R2165,,,816.0,20.0,Unknown,5% on App,57.0,34.0,0.0,Humid,Mobile App,,,
+781,C4735,R2543,,,990.0,0.0,Digital Wallet,No Discount,198.0,14.0,0.0,Sunny,Mobile App,,,
+782,C9434,R2010,,,1059.0,30.0,Credit Card,5% on App,108.0,49.0,0.0,Humid,Website,,,
+783,C3590,R2300,,,1568.0,20.0,Cash on Delivery,10%,79.0,28.0,0.0,Cloudy,Mobile App,,,
+784,C2063,R2728,,,992.0,20.0,Credit Card,No Discount,194.0,27.0,100.0,Cloudy,Mobile App,,,
+785,C5324,R2800,,,1561.0,0.0,Digital Wallet,10%,69.0,40.0,0.0,Humid,Mobile App,,,
+786,C6342,R2101,,,831.0,30.0,Credit Card,No Discount,97.0,42.0,0.0,Sunny,Website,,,
+787,C1005,R2424,,,705.0,20.0,Digital Wallet,10%,179.0,30.0,0.0,Rainy,Mobile App,,,
+788,C8489,R2391,,,556.0,40.0,Digital Wallet,No Discount,86.0,48.0,0.0,Sunny,Mobile App,,,
+789,C9659,R2778,,,714.0,40.0,Cash on Delivery,No Discount,178.0,25.0,150.0,Rainy,Partner App,,,
+790,C9195,R2213,2024-03-02 11:27:00,2024-03-02 13:16:00,1858.0,50.0,Unknown,15% New User,181.0,25.0,0.0,Cloudy,Mobile App,109.0,2024-03-02,11.0
+791,C6966,R2690,,,797.0,0.0,Digital Wallet,No Discount,149.0,47.0,0.0,Sunny,Website,,,
+792,C9837,R2087,,,1819.0,40.0,Cash on Delivery,No Discount,103.0,50.0,0.0,Cloudy,Mobile App,,,
+793,C1117,R2552,2024-11-01 01:12:00,2024-11-01 02:47:00,1618.0,0.0,Credit Card,15% New User,171.0,16.0,50.0,Sunny,Mobile App,95.0,2024-11-01,1.0
+794,C3551,R2400,,,773.0,50.0,Cash on Delivery,50 off Promo,74.0,23.0,100.0,Sunny,Mobile App,,,
+795,C6560,R2587,2024-01-01 08:15:00,2024-01-01 09:31:00,1370.0,0.0,Cash on Delivery,50 off Promo,180.0,34.0,150.0,Sunny,Partner App,76.0,2024-01-01,8.0
+796,C5289,R2888,,,642.0,20.0,Credit Card,15% New User,58.0,41.0,150.0,Sunny,Mobile App,,,
+797,C1846,R2045,2024-02-01 05:02:00,2024-02-01 06:34:00,1687.0,40.0,Cash on Delivery,No Discount,83.0,47.0,0.0,Sunny,Mobile App,92.0,2024-02-01,5.0
+798,C7316,R2671,,,956.0,0.0,Digital Wallet,No Discount,92.0,31.0,100.0,Sunny,Mobile App,,,
+799,C7469,R2462,2024-10-01 05:05:00,2024-10-01 06:55:00,1711.0,30.0,Credit Card,No Discount,123.0,25.0,0.0,Rainy,Mobile App,110.0,2024-10-01,5.0
+800,C9915,R2591,,,996.0,0.0,Digital Wallet,15% New User,143.0,38.0,0.0,Rainy,Mobile App,,,
+801,C1224,R2309,2024-11-01 06:40:00,2024-11-01 07:46:00,1562.0,40.0,Credit Card,15% New User,71.0,30.0,0.0,Rainy,Mobile App,66.0,2024-11-01,6.0
+802,C5208,R2085,2024-04-02 09:29:00,2024-04-02 10:41:00,377.0,50.0,Digital Wallet,5% on App,119.0,21.0,0.0,Sunny,Mobile App,72.0,2024-04-02,9.0
+803,C7283,R2091,,,651.0,50.0,Digital Wallet,50 off Promo,179.0,26.0,0.0,Humid,Mobile App,,,
+804,C3048,R2659,,,1736.0,40.0,Cash on Delivery,10%,143.0,46.0,0.0,Cloudy,Mobile App,,,
+805,C7233,R2672,,,210.0,20.0,Digital Wallet,50 off Promo,81.0,36.0,0.0,Sunny,Mobile App,,,
+806,C2828,R2713,2024-12-01 08:56:00,2024-12-01 10:36:00,484.0,20.0,Cash on Delivery,No Discount,155.0,34.0,150.0,Sunny,Mobile App,100.0,2024-12-01,8.0
+807,C2917,R2935,,,1956.0,50.0,Credit Card,15% New User,193.0,22.0,0.0,Rainy,Mobile App,,,
+808,C5234,R2927,,,860.0,50.0,Digital Wallet,5% on App,50.0,17.0,50.0,Sunny,Mobile App,,,
+809,C7988,R2241,,,1314.0,40.0,Digital Wallet,50 off Promo,121.0,14.0,100.0,Cloudy,Mobile App,,,
+810,C3026,R2864,,,1613.0,20.0,Credit Card,5% on App,99.0,21.0,0.0,Humid,Mobile App,,,
+811,C4744,R2001,,,1040.0,50.0,Credit Card,50 off Promo,190.0,50.0,0.0,Sunny,Mobile App,,,
+812,C1009,R2224,,,1549.0,20.0,Digital Wallet,No Discount,64.0,12.0,0.0,Sunny,Mobile App,,,
+813,C1260,R2800,,,504.0,50.0,Credit Card,10%,102.0,44.0,150.0,Humid,Website,,,
+814,C7038,R2744,2024-07-01 07:40:00,2024-07-01 08:54:00,1458.0,0.0,Cash on Delivery,5% on App,57.0,42.0,50.0,Cloudy,Mobile App,74.0,2024-07-01,7.0
+815,C3219,R2972,,,1332.0,30.0,Credit Card,5% on App,123.0,31.0,0.0,Sunny,Website,,,
+816,C8041,R2925,,,121.0,0.0,Unknown,10%,95.0,18.0,0.0,Humid,Mobile App,,,
+817,C3060,R2928,,,777.0,50.0,Digital Wallet,5% on App,118.0,50.0,150.0,Humid,Website,,,
+818,C6287,R2588,,,710.0,30.0,Cash on Delivery,5% on App,163.0,27.0,50.0,Cloudy,Mobile App,,,
+819,C2619,R2115,2024-08-01 23:32:00,2024-09-01 01:18:00,1331.0,30.0,Credit Card,50 off Promo,196.0,38.0,50.0,Cloudy,Mobile App,43306.0,2024-08-01,23.0
+820,C9512,R2665,2024-02-02 06:47:00,2024-02-02 07:21:00,107.0,50.0,Cash on Delivery,50 off Promo,172.0,48.0,0.0,Sunny,Mobile App,34.0,2024-02-02,6.0
+821,C2342,R2917,2024-03-02 01:41:00,2024-03-02 03:10:00,801.0,50.0,Cash on Delivery,10%,188.0,36.0,50.0,Sunny,Partner App,89.0,2024-03-02,1.0
+822,C3832,R2102,2024-07-02 08:03:00,2024-07-02 08:53:00,1810.0,20.0,Unknown,No Discount,166.0,45.0,0.0,Cloudy,Mobile App,50.0,2024-07-02,8.0
+823,C3824,R2193,2024-05-02 19:30:00,2024-05-02 20:23:00,1908.0,50.0,Digital Wallet,5% on App,92.0,26.0,0.0,Sunny,Mobile App,53.0,2024-05-02,19.0
+824,C2994,R2165,,,628.0,40.0,Credit Card,No Discount,69.0,43.0,0.0,Rainy,Mobile App,,,
+825,C4490,R2870,,,701.0,30.0,Digital Wallet,10%,197.0,12.0,0.0,Rainy,Website,,,
+826,C8984,R2089,,,1776.0,40.0,Credit Card,10%,70.0,14.0,0.0,Sunny,Mobile App,,,
+827,C2604,R2685,,,756.0,50.0,Credit Card,50 off Promo,131.0,23.0,0.0,Cloudy,Mobile App,,,
+828,C1235,R2121,,,265.0,20.0,Digital Wallet,5% on App,106.0,12.0,0.0,Sunny,Mobile App,,,
+829,C2908,R2142,,,948.0,40.0,Cash on Delivery,15% New User,123.0,32.0,50.0,Humid,Partner App,,,
+830,C9567,R2993,2024-05-02 20:59:00,2024-05-02 22:57:00,595.0,0.0,Cash on Delivery,10%,147.0,30.0,0.0,Sunny,Mobile App,118.0,2024-05-02,20.0
+831,C4530,R2105,,,689.0,40.0,Credit Card,5% on App,159.0,39.0,0.0,Cloudy,Mobile App,,,
+832,C6256,R2886,,,528.0,20.0,Digital Wallet,No Discount,164.0,32.0,0.0,Cloudy,Partner App,,,
+833,C3635,R2427,,,873.0,40.0,Cash on Delivery,50 off Promo,91.0,36.0,0.0,Sunny,Mobile App,,,
+834,C9162,R2304,2024-06-01 23:26:00,2024-07-01 00:17:00,262.0,50.0,Cash on Delivery,No Discount,117.0,19.0,0.0,Rainy,Mobile App,41811.0,2024-06-01,23.0
+835,C3560,R2871,2024-08-01 17:02:00,2024-08-01 18:39:00,465.0,50.0,Credit Card,10%,119.0,34.0,0.0,Rainy,Mobile App,97.0,2024-08-01,17.0
+836,C6415,R2970,2024-02-02 06:32:00,2024-02-02 07:35:00,1649.0,20.0,Credit Card,No Discount,127.0,22.0,50.0,Cloudy,Mobile App,63.0,2024-02-02,6.0
+837,C4391,R2316,,,1362.0,30.0,Digital Wallet,No Discount,139.0,25.0,0.0,Rainy,Mobile App,,,
+838,C6951,R2962,,,171.0,50.0,Credit Card,10%,160.0,50.0,0.0,Humid,Mobile App,,,
+839,C6468,R2634,,,1568.0,0.0,Cash on Delivery,5% on App,161.0,43.0,0.0,Cloudy,Website,,,
+840,C9007,R2901,,,754.0,20.0,Cash on Delivery,10%,152.0,46.0,0.0,Cloudy,Website,,,
+841,C7413,R2008,2024-04-01 06:20:00,2024-04-01 07:12:00,1945.0,40.0,Cash on Delivery,50 off Promo,194.0,31.0,100.0,Sunny,Mobile App,52.0,2024-04-01,6.0
+842,C7941,R2773,2024-07-02 10:39:00,2024-07-02 12:18:00,1632.0,40.0,Cash on Delivery,No Discount,68.0,26.0,150.0,Rainy,Mobile App,99.0,2024-07-02,10.0
+843,C5820,R2072,2024-02-02 00:51:00,2024-02-02 02:40:00,1918.0,0.0,Digital Wallet,15% New User,119.0,32.0,150.0,Cloudy,Mobile App,109.0,2024-02-02,0.0
+844,C3898,R2358,2024-07-02 18:24:00,2024-07-02 18:55:00,368.0,50.0,Digital Wallet,10%,112.0,45.0,0.0,Cloudy,Partner App,31.0,2024-07-02,18.0
+845,C8546,R2222,,,1876.0,20.0,Credit Card,10%,124.0,18.0,0.0,Sunny,Mobile App,,,
+846,C1077,R2415,,,514.0,0.0,Credit Card,50 off Promo,153.0,11.0,0.0,Humid,Mobile App,,,
+847,C8577,R2552,2024-09-01 14:59:00,2024-09-01 16:33:00,1368.0,50.0,Credit Card,No Discount,124.0,41.0,0.0,Sunny,Mobile App,94.0,2024-09-01,14.0
+848,C5227,R2369,,,1115.0,20.0,Digital Wallet,No Discount,177.0,31.0,0.0,Rainy,Mobile App,,,
+849,C1600,R2715,2024-03-02 12:21:00,2024-03-02 13:59:00,774.0,40.0,Cash on Delivery,No Discount,105.0,22.0,0.0,Sunny,Mobile App,98.0,2024-03-02,12.0
+850,C2065,R2263,2024-05-01 19:49:00,2024-05-01 21:18:00,1183.0,20.0,Credit Card,No Discount,71.0,17.0,0.0,Humid,Website,89.0,2024-05-01,19.0
+851,C3136,R2839,2024-12-01 23:01:00,,105.0,30.0,Cash on Delivery,50 off Promo,138.0,10.0,0.0,Sunny,Mobile App,,2024-12-01,23.0
+852,C7943,R2689,2024-04-02 07:56:00,2024-04-02 08:37:00,1832.0,20.0,Credit Card,No Discount,68.0,26.0,0.0,Sunny,Partner App,41.0,2024-04-02,7.0
+853,C8804,R2859,2024-08-01 05:32:00,2024-08-01 06:48:00,1081.0,30.0,Credit Card,No Discount,75.0,21.0,0.0,Humid,Mobile App,76.0,2024-08-01,5.0
+854,C7565,R2317,,,669.0,20.0,Credit Card,15% New User,72.0,13.0,0.0,Humid,Website,,,
+855,C6984,R2083,,,1940.0,30.0,Credit Card,No Discount,96.0,22.0,50.0,Sunny,Website,,,
+856,C6142,R2317,,,506.0,40.0,Credit Card,10%,62.0,40.0,0.0,Cloudy,Partner App,,,
+857,C5670,R2110,2024-07-01 06:43:00,2024-07-01 08:00:00,1340.0,50.0,Cash on Delivery,50 off Promo,115.0,50.0,0.0,Rainy,Mobile App,77.0,2024-07-01,6.0
+858,C3190,R2250,,,125.0,30.0,Credit Card,No Discount,193.0,16.0,0.0,Humid,Mobile App,,,
+859,C3712,R2382,,,1938.0,30.0,Cash on Delivery,15% New User,122.0,32.0,0.0,Sunny,Mobile App,,,
+860,C3192,R2006,,,1128.0,40.0,Digital Wallet,50 off Promo,126.0,33.0,0.0,Cloudy,Mobile App,,,
+861,C2248,R2458,2024-07-01 08:13:00,2024-07-01 09:01:00,1040.0,30.0,Credit Card,50 off Promo,80.0,14.0,0.0,Rainy,Mobile App,48.0,2024-07-01,8.0
+862,C5033,R2083,,,1655.0,0.0,Cash on Delivery,10%,134.0,14.0,0.0,Rainy,Partner App,,,
+863,C2997,R2207,,,489.0,40.0,Digital Wallet,No Discount,108.0,26.0,0.0,Rainy,Partner App,,,
+864,C4687,R2899,2024-01-02 17:24:00,2024-01-02 18:48:00,809.0,0.0,Digital Wallet,10%,128.0,39.0,50.0,Cloudy,Mobile App,84.0,2024-01-02,17.0
+865,C5018,R2389,,,670.0,40.0,Digital Wallet,No Discount,161.0,18.0,150.0,Sunny,Mobile App,,,
+866,C2970,R2313,2024-07-02 08:03:00,2024-07-02 08:34:00,1571.0,30.0,Unknown,No Discount,145.0,15.0,0.0,Humid,Partner App,31.0,2024-07-02,8.0
+867,C9389,R2021,,,853.0,0.0,Credit Card,50 off Promo,171.0,34.0,0.0,Humid,Partner App,,,
+868,C6765,R2409,2024-02-01 04:56:00,2024-02-01 06:10:00,245.0,30.0,Credit Card,No Discount,128.0,28.0,0.0,Rainy,Mobile App,74.0,2024-02-01,4.0
+869,C2202,R2894,2024-02-02 13:42:00,2024-02-02 14:43:00,1511.0,40.0,Cash on Delivery,15% New User,123.0,25.0,150.0,Sunny,Mobile App,61.0,2024-02-02,13.0
+870,C9135,R2514,,,884.0,30.0,Credit Card,15% New User,181.0,30.0,0.0,Sunny,Website,,,
+871,C6567,R2126,2024-11-01 19:08:00,2024-11-01 20:15:00,1372.0,0.0,Cash on Delivery,15% New User,148.0,11.0,0.0,Rainy,Mobile App,67.0,2024-11-01,19.0
+872,C8667,R2808,,,625.0,0.0,Credit Card,50 off Promo,175.0,19.0,0.0,Sunny,Mobile App,,,
+873,C6742,R2699,2024-12-01 21:10:00,2024-12-01 21:50:00,1585.0,30.0,Digital Wallet,10%,187.0,25.0,0.0,Humid,Partner App,40.0,2024-12-01,21.0
+874,C6788,R2873,,,112.0,20.0,Credit Card,No Discount,124.0,46.0,100.0,Sunny,Partner App,,,
+875,C6408,R2013,,,1002.0,40.0,Cash on Delivery,No Discount,63.0,24.0,0.0,Rainy,Partner App,,,
+876,C9669,R2970,2024-05-02 23:43:00,2024-06-02 01:42:00,483.0,40.0,Cash on Delivery,5% on App,87.0,22.0,100.0,Humid,Website,43319.0,2024-05-02,23.0
+877,C1922,R2977,2024-07-02 05:00:00,2024-07-02 06:24:00,655.0,30.0,Digital Wallet,10%,189.0,22.0,0.0,Sunny,Mobile App,84.0,2024-07-02,5.0
+878,C1419,R2011,,,986.0,20.0,Cash on Delivery,10%,94.0,41.0,0.0,Sunny,Mobile App,,,
+879,C3204,R2086,,,1522.0,0.0,Credit Card,50 off Promo,194.0,17.0,0.0,Cloudy,Mobile App,,,
+880,C2120,R2523,2024-06-01 15:04:00,2024-06-01 15:50:00,118.0,50.0,Credit Card,15% New User,124.0,27.0,0.0,Cloudy,Mobile App,46.0,2024-06-01,15.0
+881,C1950,R2908,2024-04-01 11:01:00,2024-04-01 12:38:00,674.0,50.0,Digital Wallet,15% New User,78.0,45.0,0.0,Cloudy,Mobile App,97.0,2024-04-01,11.0
+882,C3336,R2536,,,1614.0,30.0,Cash on Delivery,10%,67.0,35.0,0.0,Cloudy,Mobile App,,,
+883,C6373,R2300,2024-04-02 03:14:00,2024-04-02 04:43:00,850.0,20.0,Digital Wallet,50 off Promo,69.0,19.0,0.0,Humid,Mobile App,89.0,2024-04-02,3.0
+884,C3243,R2242,2024-06-02 14:15:00,2024-06-02 15:07:00,1103.0,20.0,Credit Card,50 off Promo,63.0,40.0,0.0,Cloudy,Website,52.0,2024-06-02,14.0
+885,C3645,R2121,,,518.0,40.0,Digital Wallet,No Discount,103.0,42.0,0.0,Sunny,Mobile App,,,
+886,C5612,R2146,,,1460.0,0.0,Cash on Delivery,15% New User,80.0,38.0,150.0,Sunny,Mobile App,,,
+887,C2865,R2566,,,518.0,20.0,Digital Wallet,10%,107.0,14.0,0.0,Sunny,Mobile App,,,
+888,C7028,R2749,,,1735.0,50.0,Unknown,No Discount,153.0,22.0,0.0,Sunny,Mobile App,,,
+889,C8326,R2355,2024-11-01 09:06:00,2024-11-01 10:03:00,1798.0,0.0,Cash on Delivery,No Discount,177.0,10.0,0.0,Sunny,Partner App,57.0,2024-11-01,9.0
+890,C7371,R2684,2024-07-02 04:57:00,2024-07-02 06:09:00,221.0,0.0,Credit Card,No Discount,74.0,32.0,0.0,Rainy,Mobile App,72.0,2024-07-02,4.0
+891,C7359,R2903,,,531.0,30.0,Credit Card,50 off Promo,68.0,49.0,0.0,Sunny,Mobile App,,,
+892,C8863,R2732,2024-06-01 03:03:00,2024-06-01 04:27:00,143.0,30.0,Credit Card,No Discount,185.0,12.0,150.0,Humid,Website,84.0,2024-06-01,3.0
+893,C4228,R2630,,,1995.0,30.0,Cash on Delivery,15% New User,52.0,12.0,100.0,Sunny,Mobile App,,,
+894,C4719,R2308,2024-05-02 15:45:00,2024-05-02 16:43:00,1440.0,20.0,Digital Wallet,5% on App,135.0,30.0,0.0,Sunny,Mobile App,58.0,2024-05-02,15.0
+895,C3371,R2694,,,480.0,40.0,Cash on Delivery,No Discount,194.0,45.0,0.0,Rainy,Mobile App,,,
+896,C3891,R2287,2024-02-02 07:06:00,2024-02-02 07:53:00,244.0,30.0,Credit Card,No Discount,128.0,44.0,150.0,Humid,Mobile App,47.0,2024-02-02,7.0
+897,C4756,R2306,,,1450.0,30.0,Credit Card,15% New User,58.0,24.0,50.0,Sunny,Mobile App,,,
+898,C5225,R2811,2024-03-02 04:21:00,2024-03-02 06:04:00,462.0,50.0,Digital Wallet,5% on App,143.0,49.0,0.0,Sunny,Mobile App,103.0,2024-03-02,4.0
+899,C1094,R2593,2024-07-02 01:51:00,2024-07-02 03:29:00,1173.0,30.0,Credit Card,No Discount,198.0,12.0,0.0,Sunny,Mobile App,98.0,2024-07-02,1.0
+900,C3674,R2965,,,1188.0,20.0,Credit Card,10%,188.0,30.0,0.0,Cloudy,Mobile App,,,
+901,C7898,R2913,,,454.0,50.0,Credit Card,No Discount,69.0,39.0,100.0,Cloudy,Mobile App,,,
+902,C1793,R2722,2024-04-01 08:49:00,2024-04-01 09:42:00,899.0,30.0,Digital Wallet,5% on App,84.0,48.0,0.0,Sunny,Mobile App,53.0,2024-04-01,8.0
+903,C3116,R2661,2024-08-01 15:46:00,2024-08-01 16:18:00,1287.0,30.0,Cash on Delivery,50 off Promo,102.0,30.0,150.0,Sunny,Website,32.0,2024-08-01,15.0
+904,C6779,R2548,,,1264.0,40.0,Credit Card,50 off Promo,159.0,20.0,100.0,Cloudy,Mobile App,,,
+905,C7166,R2351,,,925.0,30.0,Digital Wallet,15% New User,185.0,47.0,0.0,Humid,Mobile App,,,
+906,C1814,R2311,2024-05-02 06:49:00,2024-05-02 08:24:00,1251.0,0.0,Credit Card,5% on App,53.0,49.0,0.0,Rainy,Mobile App,95.0,2024-05-02,6.0
+907,C1345,R2872,,,497.0,50.0,Digital Wallet,No Discount,151.0,10.0,0.0,Cloudy,Mobile App,,,
+908,C9554,R2058,2024-03-01 02:22:00,2024-03-01 03:25:00,979.0,0.0,Credit Card,No Discount,128.0,38.0,150.0,Sunny,Mobile App,63.0,2024-03-01,2.0
+909,C3443,R2642,,,562.0,50.0,Digital Wallet,50 off Promo,143.0,19.0,0.0,Sunny,Website,,,
+910,C8783,R2923,,,1874.0,40.0,Credit Card,50 off Promo,97.0,37.0,0.0,Sunny,Partner App,,,
+911,C1984,R2713,,,1959.0,30.0,Cash on Delivery,10%,140.0,40.0,0.0,Rainy,Mobile App,,,
+912,C8790,R2754,,,907.0,30.0,Credit Card,50 off Promo,133.0,28.0,150.0,Humid,Mobile App,,,
+913,C1827,R2034,2024-11-01 19:21:00,2024-11-01 21:05:00,286.0,30.0,Digital Wallet,10%,117.0,12.0,0.0,Humid,Partner App,104.0,2024-11-01,19.0
+914,C4531,R2444,,,1843.0,50.0,Credit Card,No Discount,188.0,45.0,0.0,Humid,Mobile App,,,
+915,C8147,R2092,,,831.0,30.0,Cash on Delivery,No Discount,174.0,24.0,50.0,Humid,Mobile App,,,
+916,C5451,R2949,2024-01-02 05:50:00,2024-01-02 06:24:00,1313.0,0.0,Credit Card,10%,122.0,42.0,0.0,Humid,Mobile App,34.0,2024-01-02,5.0
+917,C4876,R2958,,,1511.0,30.0,Digital Wallet,15% New User,128.0,50.0,0.0,Sunny,Mobile App,,,
+918,C6959,R2206,,,528.0,40.0,Digital Wallet,50 off Promo,125.0,35.0,0.0,Sunny,Website,,,
+919,C1126,R2352,2024-04-01 14:39:00,2024-04-01 15:45:00,957.0,0.0,Unknown,10%,122.0,25.0,0.0,Sunny,Mobile App,66.0,2024-04-01,14.0
+920,C4177,R2902,,,1407.0,30.0,Digital Wallet,No Discount,126.0,45.0,150.0,Cloudy,Partner App,,,
+921,C9795,R2331,,,1040.0,30.0,Credit Card,5% on App,97.0,42.0,0.0,Sunny,Mobile App,,,
+922,C7024,R2816,2024-09-01 13:21:00,2024-09-01 15:00:00,336.0,20.0,Credit Card,10%,151.0,29.0,150.0,Rainy,Mobile App,99.0,2024-09-01,13.0
+923,C6109,R2861,,,1317.0,50.0,Credit Card,50 off Promo,155.0,22.0,0.0,Cloudy,Mobile App,,,
+924,C5146,R2724,2024-06-02 01:11:00,2024-06-02 02:58:00,1410.0,0.0,Digital Wallet,15% New User,126.0,42.0,50.0,Cloudy,Mobile App,107.0,2024-06-02,1.0
+925,C8196,R2158,2024-08-01 10:05:00,2024-08-01 10:53:00,870.0,20.0,Unknown,No Discount,88.0,14.0,50.0,Sunny,Mobile App,48.0,2024-08-01,10.0
+926,C4368,R2953,2024-03-01 04:21:00,2024-03-01 06:08:00,857.0,40.0,Credit Card,15% New User,107.0,46.0,100.0,Sunny,Mobile App,107.0,2024-03-01,4.0
+927,C4797,R2956,2024-06-02 05:13:00,2024-06-02 06:22:00,235.0,50.0,Credit Card,5% on App,68.0,23.0,0.0,Sunny,Mobile App,69.0,2024-06-02,5.0
+928,C2792,R2023,,,891.0,30.0,Cash on Delivery,10%,137.0,36.0,0.0,Humid,Website,,,
+929,C6732,R2403,2024-06-01 20:06:00,2024-06-01 21:35:00,1906.0,30.0,Digital Wallet,10%,162.0,32.0,0.0,Cloudy,Mobile App,89.0,2024-06-01,20.0
+930,C4476,R2804,2024-06-01 23:29:00,2024-07-01 00:40:00,270.0,0.0,Digital Wallet,50 off Promo,128.0,23.0,0.0,Rainy,Mobile App,41831.0,2024-06-01,23.0
+931,C4417,R2515,2024-08-01 16:21:00,2024-08-01 18:11:00,258.0,30.0,Digital Wallet,10%,126.0,49.0,0.0,Sunny,Mobile App,110.0,2024-08-01,16.0
+932,C2645,R2731,,,300.0,50.0,Cash on Delivery,No Discount,77.0,13.0,0.0,Sunny,Mobile App,,,
+933,C4030,R2363,,,1610.0,30.0,Digital Wallet,5% on App,115.0,48.0,0.0,Cloudy,Website,,,
+934,C3872,R2381,2024-03-01 19:35:00,2024-03-01 20:57:00,1680.0,40.0,Cash on Delivery,15% New User,59.0,28.0,0.0,Rainy,Website,82.0,2024-03-01,19.0
+935,C4072,R2531,2024-07-02 11:52:00,2024-07-02 12:28:00,1061.0,30.0,Cash on Delivery,5% on App,175.0,13.0,0.0,Rainy,Website,36.0,2024-07-02,11.0
+936,C2854,R2955,2024-01-02 22:21:00,2024-01-02 22:55:00,1899.0,40.0,Digital Wallet,10%,107.0,39.0,50.0,Sunny,Mobile App,34.0,2024-01-02,22.0
+937,C5021,R2151,,,682.0,50.0,Credit Card,15% New User,191.0,28.0,0.0,Humid,Mobile App,,,
+938,C5662,R2561,,,1627.0,50.0,Credit Card,50 off Promo,174.0,40.0,0.0,Sunny,Mobile App,,,
+939,C7514,R2688,,,975.0,30.0,Digital Wallet,5% on App,161.0,40.0,50.0,Humid,Mobile App,,,
+940,C6031,R2946,,,470.0,40.0,Digital Wallet,15% New User,133.0,18.0,100.0,Sunny,Mobile App,,,
+941,C3708,R2607,,,202.0,40.0,Cash on Delivery,15% New User,192.0,22.0,0.0,Sunny,Mobile App,,,
+942,C8112,R2616,,,1101.0,20.0,Digital Wallet,15% New User,145.0,23.0,0.0,Rainy,Mobile App,,,
+943,C9393,R2419,,,1248.0,30.0,Cash on Delivery,No Discount,82.0,19.0,0.0,Sunny,Mobile App,,,
+944,C4507,R2249,,,1436.0,30.0,Digital Wallet,5% on App,194.0,40.0,0.0,Cloudy,Mobile App,,,
+945,C7456,R2116,2024-10-01 09:25:00,2024-10-01 10:09:00,1075.0,30.0,Credit Card,15% New User,190.0,46.0,0.0,Cloudy,Website,44.0,2024-10-01,9.0
+946,C5212,R2865,2024-02-02 19:20:00,2024-02-02 20:40:00,897.0,20.0,Credit Card,5% on App,96.0,32.0,0.0,Sunny,Partner App,80.0,2024-02-02,19.0
+947,C8970,R2511,2024-07-01 19:05:00,2024-07-01 20:22:00,1581.0,40.0,Digital Wallet,15% New User,161.0,36.0,0.0,Rainy,Mobile App,77.0,2024-07-01,19.0
+948,C9766,R2739,,,1353.0,30.0,Cash on Delivery,50 off Promo,193.0,15.0,0.0,Humid,Partner App,,,
+949,C1536,R2577,,,757.0,50.0,Credit Card,50 off Promo,92.0,35.0,0.0,Humid,Mobile App,,,
+950,C2625,R2334,,,981.0,0.0,Cash on Delivery,50 off Promo,57.0,11.0,150.0,Sunny,Partner App,,,
+951,C8973,R2417,2024-09-01 21:38:00,2024-09-01 22:10:00,1320.0,20.0,Digital Wallet,10%,52.0,22.0,0.0,Cloudy,Partner App,32.0,2024-09-01,21.0
+952,C9577,R2931,,,832.0,50.0,Digital Wallet,No Discount,174.0,30.0,0.0,Sunny,Mobile App,,,
+953,C9070,R2773,2024-03-02 04:19:00,2024-03-02 06:01:00,522.0,40.0,Credit Card,10%,61.0,10.0,0.0,Sunny,Website,102.0,2024-03-02,4.0
+954,C9666,R2294,,,671.0,0.0,Digital Wallet,No Discount,133.0,49.0,150.0,Sunny,Partner App,,,
+955,C9609,R2937,,,1733.0,50.0,Credit Card,10%,65.0,41.0,0.0,Humid,Partner App,,,
+956,C7490,R2754,2024-02-01 20:33:00,2024-02-01 22:23:00,270.0,0.0,Cash on Delivery,5% on App,127.0,31.0,0.0,Humid,Partner App,110.0,2024-02-01,20.0
+957,C4600,R2370,,,1505.0,20.0,Credit Card,5% on App,108.0,38.0,0.0,Rainy,Mobile App,,,
+958,C7783,R2185,,,272.0,40.0,Credit Card,5% on App,112.0,11.0,0.0,Cloudy,Mobile App,,,
+959,C5971,R2245,,,762.0,0.0,Cash on Delivery,10%,98.0,49.0,0.0,Cloudy,Website,,,
+960,C2205,R2636,2024-11-01 11:08:00,2024-11-01 12:39:00,552.0,50.0,Credit Card,No Discount,100.0,47.0,0.0,Cloudy,Mobile App,91.0,2024-11-01,11.0
+961,C2990,R2267,,,449.0,30.0,Credit Card,10%,82.0,20.0,0.0,Cloudy,Mobile App,,,
+962,C6299,R2642,2024-01-01 19:08:00,2024-01-01 20:46:00,1757.0,20.0,Digital Wallet,15% New User,79.0,26.0,150.0,Cloudy,Mobile App,98.0,2024-01-01,19.0
+963,C4572,R2236,2024-10-01 14:34:00,2024-10-01 15:44:00,593.0,50.0,Cash on Delivery,15% New User,125.0,17.0,100.0,Sunny,Mobile App,70.0,2024-10-01,14.0
+964,C6975,R2529,2024-01-02 19:06:00,2024-01-02 20:52:00,719.0,30.0,Credit Card,5% on App,64.0,31.0,0.0,Sunny,Mobile App,106.0,2024-01-02,19.0
+965,C7320,R2551,2024-05-02 01:09:00,2024-05-02 01:39:00,1127.0,0.0,Cash on Delivery,10%,131.0,13.0,0.0,Humid,Website,30.0,2024-05-02,1.0
+966,C5380,R2020,,,1216.0,30.0,Cash on Delivery,15% New User,141.0,20.0,100.0,Cloudy,Mobile App,,,
+967,C5757,R2910,,,1018.0,20.0,Credit Card,50 off Promo,72.0,17.0,0.0,Humid,Website,,,
+968,C3713,R2736,,,105.0,0.0,Digital Wallet,15% New User,143.0,18.0,0.0,Sunny,Website,,,
+969,C6588,R2866,,,387.0,50.0,Cash on Delivery,50 off Promo,94.0,35.0,0.0,Cloudy,Mobile App,,,
+970,C1966,R2793,,,1741.0,0.0,Credit Card,10%,111.0,11.0,50.0,Sunny,Mobile App,,,
+971,C5944,R2519,2024-07-02 04:28:00,2024-07-02 05:07:00,1269.0,50.0,Cash on Delivery,10%,64.0,25.0,0.0,Sunny,Mobile App,39.0,2024-07-02,4.0
+972,C4432,R2099,2024-05-02 01:17:00,2024-05-02 02:14:00,1906.0,40.0,Digital Wallet,10%,95.0,40.0,0.0,Sunny,Partner App,57.0,2024-05-02,1.0
+973,C1688,R2751,,,1547.0,50.0,Digital Wallet,15% New User,128.0,15.0,150.0,Sunny,Website,,,
+974,C5243,R2477,,,707.0,50.0,Digital Wallet,No Discount,124.0,30.0,0.0,Humid,Mobile App,,,
+975,C4701,R2598,2024-05-02 03:51:00,2024-05-02 04:32:00,556.0,50.0,Credit Card,15% New User,101.0,35.0,0.0,Sunny,Mobile App,41.0,2024-05-02,3.0
+976,C9533,R2297,,,1864.0,30.0,Credit Card,15% New User,137.0,30.0,0.0,Cloudy,Mobile App,,,
+977,C6182,R2939,,,1325.0,50.0,Digital Wallet,5% on App,106.0,37.0,0.0,Cloudy,Mobile App,,,
+978,C7704,R2525,,,1335.0,20.0,Credit Card,5% on App,132.0,17.0,50.0,Cloudy,Partner App,,,
+979,C5422,R2333,2024-02-02 06:59:00,2024-02-02 08:35:00,1040.0,20.0,Digital Wallet,15% New User,115.0,23.0,100.0,Cloudy,Website,96.0,2024-02-02,6.0
+980,C2759,R2001,2024-08-01 16:41:00,2024-08-01 17:56:00,723.0,30.0,Credit Card,50 off Promo,199.0,33.0,0.0,Sunny,Mobile App,75.0,2024-08-01,16.0
+981,C3482,R2374,,,475.0,30.0,Unknown,5% on App,69.0,46.0,0.0,Humid,Partner App,,,
+982,C9058,R2292,2024-12-01 00:30:00,2024-12-01 01:14:00,546.0,0.0,Cash on Delivery,15% New User,82.0,30.0,0.0,Rainy,Mobile App,44.0,2024-12-01,0.0
+983,C1951,R2836,2024-01-01 05:27:00,2024-01-01 07:07:00,934.0,20.0,Digital Wallet,No Discount,121.0,40.0,0.0,Rainy,Partner App,100.0,2024-01-01,5.0
+984,C9914,R2933,2024-01-01 20:33:00,2024-01-01 21:38:00,1229.0,20.0,Digital Wallet,50 off Promo,74.0,41.0,0.0,Cloudy,Mobile App,65.0,2024-01-01,20.0
+985,C3079,R2552,,,1774.0,40.0,Credit Card,10%,95.0,50.0,0.0,Sunny,Mobile App,,,
+986,C3717,R2317,2024-12-01 04:46:00,2024-12-01 06:33:00,910.0,50.0,Credit Card,15% New User,128.0,30.0,150.0,Humid,Partner App,107.0,2024-12-01,4.0
+987,C5524,R2501,,,1524.0,20.0,Credit Card,15% New User,147.0,30.0,0.0,Sunny,Mobile App,,,
+988,C9477,R2827,2024-06-01 15:13:00,2024-06-01 16:49:00,1219.0,0.0,Credit Card,No Discount,106.0,11.0,0.0,Sunny,Mobile App,96.0,2024-06-01,15.0
+989,C8311,R2380,,,1511.0,0.0,Credit Card,5% on App,136.0,10.0,0.0,Sunny,Partner App,,,
+990,C8186,R2622,2024-09-01 17:54:00,2024-09-01 18:42:00,1058.0,50.0,Credit Card,5% on App,182.0,45.0,0.0,Rainy,Mobile App,48.0,2024-09-01,17.0
+991,C3065,R2013,,,1575.0,50.0,Cash on Delivery,5% on App,104.0,21.0,0.0,Cloudy,Mobile App,,,
+992,C1768,R2503,2024-04-01 03:00:00,2024-04-01 04:23:00,948.0,40.0,Digital Wallet,10%,110.0,18.0,0.0,Rainy,Mobile App,83.0,2024-04-01,3.0
+993,C6490,R2230,,,908.0,30.0,Digital Wallet,50 off Promo,138.0,30.0,0.0,Rainy,Mobile App,,,
+994,C7645,R2984,,,1078.0,0.0,Digital Wallet,50 off Promo,57.0,50.0,0.0,Sunny,Mobile App,,,
+995,C6083,R2083,2024-07-01 13:14:00,2024-07-01 14:16:00,515.0,50.0,Cash on Delivery,5% on App,128.0,37.0,0.0,Humid,Mobile App,62.0,2024-07-01,13.0
+996,C6232,R2129,,,825.0,0.0,Digital Wallet,5% on App,165.0,47.0,50.0,Cloudy,Website,,,
+997,C6797,R2742,,,1627.0,30.0,Cash on Delivery,No Discount,110.0,42.0,0.0,Cloudy,Mobile App,,,
+998,C5926,R2837,,,553.0,20.0,Cash on Delivery,No Discount,64.0,31.0,0.0,Sunny,Mobile App,,,
+999,C7016,R2144,,,1040.0,0.0,Cash on Delivery,15% New User,199.0,34.0,0.0,Humid,Website,,,
+1000,C4335,R2890,2024-08-01 14:46:00,2024-08-01 15:39:00,1657.0,20.0,Digital Wallet,15% New User,180.0,30.0,100.0,Sunny,Mobile App,53.0,2024-08-01,14.0
